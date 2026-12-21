@@ -2,44 +2,56 @@
 # Status: reading, planned, completed, paused, dropped.
 # Add an opinion, progress in pages or dates whenever useful.
 
+- title: "What I Talk About When I Talk About Running"
+  author: "Haruki Murakami"
+  tags: [biography, sports, memoir, autobiography, nonfiction]
+  status: reading
+  link: https://www.goodreads.com/book/show/197773418-slow-productivity
+
+- title: "Slow Productivity"
+  author: "Cal Newport"
+  tags: [technology, productivity, attention, nonfiction]
+  status: reading
+  link: https://www.goodreads.com/book/show/197773418-slow-productivity
+
 - title: "Digital Minimalism"
   author: "Cal Newport"
-  tags: [technology, minimalism, attention]
+  tags: [technology, minimalism, attention, nonfiction]
   status: completed
   opinion: "Changed me"
   link: https://www.goodreads.com/book/show/40672036-digital-minimalism
 
 - title: "Dopamine Nation"
   author: "Anna Lembke"
-  tags: [psychology, addiction, pleasure]
+  tags: [psychology, addiction, pleasure, nonfiction]
   status: completed
   opinion: "Changed me"
   link: https://www.goodreads.com/book/show/55723020-dopamine-nation?ref=rae_2
 
 - title: "Goodbye, Things"
   author: "Fumio Sasaki"
-  tags: [minimalism, possessions, lifestyle]
+  tags: [minimalism, possessions, lifestyle, nonfiction]
   status: completed
   opinion: "Changed me"
   link: https://www.goodreads.com/book/show/30231806-goodbye-things
 
 - title: "Surely You're Joking, Mr. Feynman!"
   author: "Richard P. Feynman"
-  tags: [memoir, physics, curiosity]
+  tags: [memoir, physics, curiosity, nonfiction]
   status: completed
   opinion: "Changed me"
   link: https://www.goodreads.com/book/show/35167685-surely-you-re-joking-mr-feynman
 
 - title: "The Courage to Be Disliked"
   author: "Ichiro Kishimi & Fumitake Koga"
-  tags: [psychology, philosophy, relationships]
+  tags: [psychology, philosophy, relationships, nonfiction]
   status: completed
   opinion: "Changed me"
   link: https://www.goodreads.com/book/show/43306206-the-courage-to-be-disliked
 
 - title: "The Molecule of More"
   author: "Daniel Z. Lieberman & Michael E. Long"
-  tags: [neuroscience, motivation, desire]
+  tags: [neuroscience, motivation, desire, nonfiction]
   status: completed
   opinion: "Changed me"
   link: https://www.goodreads.com/book/show/38728977-the-molecule-of-more
