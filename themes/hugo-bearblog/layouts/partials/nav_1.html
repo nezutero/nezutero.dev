@@ -1,0 +1,25 @@
+{{- /* Bear Blog uses this partial for its main header navigation. */ -}}
+{{- $library := site.GetPage "/library" -}}
+{{- $links := slice -}}
+{{- $found := false -}}
+{{- range site.Menus.main -}}
+  {{- $match := false -}}
+  {{- if $library -}}
+    {{- $match = or (eq .URL $library.RelPermalink) (eq .URL $library.Permalink) (eq .Identifier "library") (eq (lower .Name) "library") -}}
+  {{- end -}}
+  {{- if $match -}}
+    {{- if not $found -}}
+      {{- $links = $links | append (dict "name" .Name "url" $library.RelPermalink "weight" .Weight) -}}
+    {{- end -}}
+    {{- $found = true -}}
+  {{- else -}}
+    {{- $links = $links | append (dict "name" .Name "url" .URL "weight" .Weight) -}}
+  {{- end -}}
+{{- end -}}
+{{- if and $library (not $found) -}}
+  {{- $links = $links | append (dict "name" $library.Title "url" $library.RelPermalink "weight" ($library.Weight | default 4)) -}}
+  {{- $links = sort $links "weight" -}}
+{{- end -}}
+{{ range $links }}
+<a href="{{ .url }}">{{ .name }}</a>
+{{ end }}

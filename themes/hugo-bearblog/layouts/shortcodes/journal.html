@@ -1,0 +1,122 @@
+{{- $kind := .Get 0 -}}
+{{- $reading := in (slice "books" "manga") $kind -}}
+{{- $active := cond $reading "reading" "watching" -}}
+{{- $unit := cond $reading (cond (eq $kind "books") "pages" "chapters") "episodes" -}}
+{{- $works := slice -}}
+{{- if ge hugo.Version "0.156.0" -}}
+  {{- $works = index hugo.Data $kind | default slice -}}
+{{- else -}}
+  {{- $works = index site.Data $kind | default slice -}}
+{{- end -}}
+<link rel="stylesheet" href="{{ "journal/journal.css" | relURL }}">
+<section class="journal" aria-label="{{ $kind | title }} journal" data-active="{{ $active }}">
+  <nav class="j-nav" aria-label="Collections">
+    {{ range $key := slice "books" "manga" "anime" "movies" "series" }}
+      {{ with site.GetPage (printf "/%s" $key) }}
+        <a href="{{ .RelPermalink }}"{{ if eq $key $kind }} aria-current="page"{{ end }}>{{ .Title }}</a>
+      {{ end }}
+    {{ end }}
+  </nav>
+  {{ if not $works }}
+    <p>No entries yet.</p>
+  {{ else }}
+  <script defer src="{{ "journal/journal.js" | relURL }}"></script>
+  <div class="j-tools" hidden>
+    <div class="j-states" role="group" aria-label="Filter by status"></div>
+    <div class="j-fields">
+      <input type="search" aria-label="Search {{ $kind }}" placeholder="Search {{ $kind }}...">
+      <select aria-label="Filter by opinion"><option value="">All opinions</option></select>
+      <select aria-label="Filter by format"><option value="">All formats</option></select>
+      <select aria-label="Filter by tag"><option value="">All tags</option></select>
+    </div>
+    <div class="j-info">
+      <span role="status"></span>
+      <button type="button" class="j-clear" hidden>Clear filters</button>
+    </div>
+  </div>
+  <div class="j-head j-grid" aria-hidden="true">
+    <span>Title</span><span>Opinion</span>
+    {{ if $reading }}<span>Status</span>{{ else }}<span>Progress</span><span>Format</span>{{ end }}
+  </div>
+  {{- range $work := sort $works "title" }}
+    {{- if not $work.title }}{{ errorf "Missing title in data/%s.yaml" $kind }}{{ end -}}
+    {{- $states := slice -}}
+    {{- $parts := $work.parts | default (slice $work) -}}
+    {{- $formats := slice -}}
+    {{- $counts := slice -}}
+    {{- $done := 0 -}}
+    {{- range $p := $parts -}}
+      {{- if not (in (slice $active "completed" "paused" "dropped" "planned") $p.status) -}}
+        {{- errorf "Check the status of %q in data/%s.yaml: %v" $work.title $kind $p.status -}}
+      {{- end -}}
+      {{- $states = $states | append ($p.status | title) -}}
+      {{- with $p.format }}{{ $formats = $formats | append . }}{{ end -}}
+      {{- if eq $p.status "completed" }}{{ $done = add $done 1 }}{{ end -}}
+      {{- $label := "" -}}
+      {{- $measure := $unit -}}
+      {{- range $key := slice "pages" "chapters" "volumes" "episodes" "segments" -}}
+        {{- if index $p $key }}{{ $measure = $key }}{{ end -}}
+      {{- end -}}
+      {{- $total := index $p $measure -}}
+      {{- if $total -}}
+        {{- $label = printf "%v %s" $total $measure -}}
+        {{- if isset $p "progress" -}}
+          {{- $label = printf "%v/%v %s" $p.progress $total $measure -}}
+          {{- if and (eq $p.status "completed") (ne $p.progress $total) -}}
+            {{- $label = printf "%v %s (%v logged)" $total $measure $p.progress -}}
+          {{- end -}}
+        {{- end -}}
+      {{- else if isset $p "progress" -}}
+        {{- $label = printf "%v %s" $p.progress $measure -}}
+      {{- end -}}
+      {{- if and (eq $label "1 chapters") (eq $kind "manga") }}{{ $label = "1 chapter" }}{{ end -}}
+      {{- $counts = $counts | append $label -}}
+    {{- end -}}
+    {{- $states = uniq $states -}}
+    {{- $formats = uniq $formats -}}
+    {{- $url := or $work.link (index $parts 0).link -}}
+    <details class="j-work">
+      <summary class="j-grid">
+        <span class="j-name">
+          {{- if $url -}}<a href="{{ $url }}" target="_blank" rel="noopener noreferrer">{{ $work.title }}</a>
+          {{- else -}}{{ $work.title }}{{- end -}}
+          {{- with $work.edition }} <small>({{ . }})</small>{{ end -}}
+          {{- with $work.author }} <small class="j-author">{{ . }}</small>{{ end }}
+        </span>
+        <span class="j-op">{{ with $work.opinion }}{{ . }}{{ end }}</span>
+        {{ if $reading }}
+          <span>{{ delimit $states " / " }}</span>
+        {{ else }}
+          <span>
+            {{ if gt (len $parts) 1 }}{{ $done }}/{{ len $parts }} parts
+            {{ else if and $work.episodes (eq $work.status "completed") (not (isset $work "progress")) }}{{ $work.episodes }}/{{ $work.episodes }}
+            {{ else if and $work.episodes (not (isset $work "progress")) }}0/{{ $work.episodes }}
+            {{ else if index $counts 0 }}{{ replace (index $counts 0) " episodes" "" }}
+            {{ else }}{{ $work.status | title }}{{ end }}
+          </span>
+          <span>{{ if $formats }}{{ index $formats 0 }}{{ if gt (len $formats) 1 }} +{{ sub (len $formats) 1 }}{{ end }}{{ end }}</span>
+        {{ end }}
+      </summary>
+      <div class="j-extra">
+        {{ with $work.original }}<div>({{ . }})</div>{{ end }}
+        {{ with $work.tags }}<div class="j-tags">{{ range . }}<span>{{ . }}</span>{{ end }}</div>{{ end }}
+        <ul>
+          {{ range $i, $p := $parts }}
+          <li data-status="{{ $p.status }}" data-format="{{ $p.format | default "" }}">
+            {{ with $p.name }}
+              {{ if $p.link }}<a href="{{ $p.link }}" target="_blank" rel="noopener noreferrer">{{ . }}</a>{{ else }}{{ . }}{{ end }}
+              {{ with $p.original }} ({{ . }}){{ end }}<br>
+            {{ end }}
+            {{ $p.status | title }}{{ with $p.format }} - {{ . }}{{ end }}{{ with index $counts $i }} - {{ . }}{{ end }}
+            {{ with $p.volumes_read }} - {{ . }} {{ if eq . 1 }}volume{{ else }}volumes{{ end }}{{ end }}
+            {{ with $p.started }}<span>Started <time datetime="{{ . }}">{{ . }}</time></span>{{ end }}
+            {{ with $p.finished }}<span>{{ if eq $p.status "dropped" }}Stopped{{ else }}Finished{{ end }} <time datetime="{{ . }}">{{ . }}</time></span>{{ end }}
+            {{ if $p.check_date }}<strong>Check date</strong>{{ end }}
+          </li>
+          {{ end }}
+        </ul>
+      </div>
+    </details>
+  {{ end }}
+  {{ end }}
+</section>

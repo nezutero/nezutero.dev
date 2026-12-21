@@ -1,0 +1,5 @@
+---
+title: "anime"
+---
+
+{{< journal "anime" >}}

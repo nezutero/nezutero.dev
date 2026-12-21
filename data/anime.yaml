@@ -1,0 +1,4982 @@
+# Anime journal
+# Add a work anywhere, including at the end. Use spaces, not tabs.
+# - title: "Monster"
+#   status: planned
+#
+# Status: planned, watching, paused, dropped, completed.
+# Opinion is optional and belongs to the whole work.
+# Use either a single status or a parts list with a status per installment.
+# Dates are YYYY-MM-DD. For completed entries, progress defaults to episodes.
+# Keep links optional. The table is built locally from this file.
+
+- title: "5 Centimeters per Second"
+  original: "Byousoku 5 Centimeter"
+  opinion: Didn't like it
+  tags: [romance, drama, distance]
+  status: completed
+  format: Movie
+  segments: 3
+  finished: "2023-04-09"
+  link: https://anilist.co/anime/1689
+
+- title: "86 Eighty-Six"
+  original: "86: Eighty Six"
+  opinion: Changed me
+  tags: [sci-fi, mecha, war]
+  parts:
+    - name: "Part 1"
+      status: completed
+      format: TV
+      episodes: 11
+      started: "2026-09-08"
+      finished: "2026-09-16"
+      link: https://anilist.co/anime/116589
+    - name: "Part 2"
+      original: "86: Eighty Six Part 2"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2026-09-16"
+      finished: "2026-09-20"
+      link: https://anilist.co/anime/131586
+
+- title: "91 Days"
+  original: "91Days"
+  opinion: Enjoyed it
+  tags: [crime, revenge, drama]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-10-26"
+  finished: "2023-11-29"
+  link: https://anilist.co/anime/21711
+
+- title: "100 Meters"
+  original: "Hyakuemu."
+  opinion: Changed me
+  tags: [sports, running, drama]
+  status: completed
+  format: Movie
+  started: "2026-07-06"
+  finished: "2026-07-06"
+  link: https://anilist.co/anime/177687
+
+- title: "365 Days to the Wedding"
+  original: "Kekkon Suru tte, Hontou desu ka"
+  opinion: Didn't like it
+  tags: [romance, comedy, workplace]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-10-14"
+  finished: "2025-01-23"
+  link: https://anilist.co/anime/165790
+
+- title: "A Condition Called Love"
+  original: "Hananoi-kun to Koi no Yamai"
+  opinion: Didn't like it
+  tags: [romance, school, drama]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-04-08"
+  finished: "2024-09-24"
+  link: https://anilist.co/anime/165855
+
+- title: "A Journey Through Another World: Raising Kids While Adventuring"
+  original: "Isekai Yururi Kikou: Kosodate Shinagara Boukensha Shimasu"
+  opinion: Didn't like it
+  tags: [isekai, adventure, family]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 6
+  link: https://anilist.co/anime/171031
+
+- title: "A Place Further Than the Universe"
+  original: "Sora yori mo Tooi Basho"
+  opinion: Changed me
+  tags: [adventure, friendship, travel]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2026-08-05"
+  finished: "2026-08-06"
+  link: https://anilist.co/anime/99426
+
+- title: "A Playthrough of a Certain Dude's VRMMO Life"
+  original: "Toaru Ossan no VRMMO Katsudouki"
+  opinion: Didn't like it
+  tags: [gaming, fantasy, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-10-13"
+  link: https://anilist.co/anime/161364
+
+- title: "A Returner's Magic Should Be Special"
+  original: "Kikansha no Mahou wa Tokubetsu desu"
+  opinion: Enjoyed it
+  tags: [fantasy, magic, time travel]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-10-12"
+  finished: "2023-10-12"
+  link: https://anilist.co/anime/163142
+
+- title: "A Silent Voice"
+  original: "Koe no Katachi"
+  opinion: Loved it
+  tags: [drama, bullying, redemption]
+  status: completed
+  format: Movie
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/20954
+
+- title: "Aesthetica of a Rogue Hero"
+  original: "Hagure Yuusha no Estetica"
+  opinion: Didn't like it
+  tags: [fantasy, action, ecchi]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/13161
+
+- title: "Akame ga Kill!"
+  opinion: Enjoyed it
+  tags: [action, fantasy, tragedy]
+  status: completed
+  format: TV
+  episodes: 24
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/20613
+
+- title: "Akashic Records of Bastard Magic Instructor"
+  original: "Rokudenashi Majutsu Koushi to Akashic Records"
+  opinion: Enjoyed it
+  tags: [fantasy, magic, school]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/21700
+
+- title: "Alya Sometimes Hides Her Feelings in Russian"
+  original: "Tokidoki Bosotto Rossiya-go de Dereru Tonari no Alya-san"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-13"
+  finished: "2024-11-26"
+  link: https://anilist.co/anime/162804
+
+- title: "Am I Actually the Strongest?"
+  original: "Jitsu wa Ore, Saikyou Deshita?"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, magic]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-07-09"
+  finished: "2023-08-13"
+  link: https://anilist.co/anime/154391
+
+- title: "An Archdemon's Dilemma: How to Love Your Elf Bride"
+  original: "Maou no Ore ga Dorei Elf wo Yome ni Shitanda ga, Dou Medereba Ii?"
+  opinion: Enjoyed it
+  tags: [fantasy, romance, comedy]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-04-08"
+  finished: "2024-07-07"
+  link: https://anilist.co/anime/156023
+
+- title: "Angel Beats!"
+  opinion: Enjoyed it
+  tags: [supernatural, drama, afterlife]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-03-27"
+  link: https://anilist.co/anime/6547
+
+- title: "Angels of Death"
+  original: "Satsuriku no Tenshi"
+  opinion: Enjoyed it
+  tags: [horror, psychological, mystery]
+  status: completed
+  format: TV
+  episodes: 16
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/99629
+
+- title: "Anohana: The Flower We Saw That Day"
+  original: "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai."
+  opinion: Loved it
+  tags: [supernatural, friendship, grief]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2023-07-11"
+      link: https://anilist.co/anime/9989
+    - name: "The Movie"
+      original: "Ano Hi Mita Hana no Namae wo Bokutachi wa Mada Shiranai. Movie"
+      status: completed
+      format: Movie
+      started: "2023-07-12"
+      finished: "2023-07-12"
+      link: https://anilist.co/anime/15039
+
+- title: "Another"
+  opinion: Enjoyed it
+  tags: [horror, mystery, supernatural]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/11111
+
+- title: "Arifureta: From Commonplace to World's Strongest"
+  original: "Arifureta Shokugyou de Sekai Saikyou"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, survival]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/100668
+    - name: "S2"
+      original: "Arifureta Shokugyou de Sekai Saikyou 2nd season"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/112323
+    - name: "S3"
+      original: "Arifureta Shokugyou de Sekai Saikyou 3rd season"
+      status: completed
+      format: TV
+      episodes: 16
+      finished: "2025-05-28"
+      link: https://anilist.co/anime/154473
+    - name: "The Miraculous Meeting and the Phantasmagorical Adventure"
+      original: "Arifureta Shokugyou de Sekai Saikyou: Maboroshi no Bouken to Kiseki no Kaigou"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/146921
+
+- title: "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World"
+  original: "Tensei Kizoku, Kantei Skill de Nariagaru"
+  opinion: Enjoyed it
+  tags: [isekai, politics, strategy]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-04-22"
+      finished: "2024-07-12"
+      link: https://anilist.co/anime/164702
+    - name: "S2"
+      original: "Tensei Kizoku, Kantei Skill de Nariagaru 2nd Season"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-10-06"
+      finished: "2025-01-23"
+      link: https://anilist.co/anime/178434
+
+- title: "As You Like It"
+  original: "Oki ni Mesu mama"
+  opinion: Enjoyed it
+  tags: [music]
+  status: completed
+  format: Music video
+  finished: "2025-04-13"
+  link: https://anilist.co/anime/107176
+
+- title: "Assassination Classroom"
+  original: "Ansatsu Kyoushitsu"
+  opinion: Enjoyed it
+  tags: [comedy, school, action]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 22
+      started: "2023-07-11"
+      finished: "2023-09-19"
+      link: https://anilist.co/anime/20755
+    - name: "S2"
+      original: "Ansatsu Kyoushitsu 2nd Season"
+      status: completed
+      format: TV
+      episodes: 25
+      started: "2023-07-11"
+      finished: "2024-05-22"
+      link: https://anilist.co/anime/21170
+    - name: "365 Days' Time"
+      original: "Ansatsu Kyoushitsu Movie: 365-Nichi no Jikan"
+      status: completed
+      format: Movie
+      started: "2023-07-11"
+      finished: "2023-10-13"
+      link: https://anilist.co/anime/101102
+
+- title: "Attack on Titan"
+  original: "Shingeki no Kyojin"
+  opinion: Loved it
+  tags: [action, war, politics, survival]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/16498
+    - name: "S2"
+      original: "Shingeki no Kyojin Season 2"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20958
+    - name: "S3, part 1"
+      original: "Shingeki no Kyojin Season 3"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/99147
+    - name: "S3, part 2"
+      original: "Shingeki no Kyojin Season 3 Part 2"
+      status: completed
+      format: TV
+      episodes: 10
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/104578
+    - name: "Final Season, part 1"
+      original: "Shingeki no Kyojin: The Final Season"
+      status: completed
+      format: TV
+      episodes: 16
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/110277
+    - name: "Final Season, part 2"
+      original: "Shingeki no Kyojin: The Final Season Part 2"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/131681
+    - name: "The Final Chapters, special 1"
+      original: "Shingeki no Kyojin: The Final Season - Kanketsu-hen Zenpen"
+      status: completed
+      format: Special
+      episodes: 1
+      progress: 2
+      started: "2023-07-11"
+      finished: "2023-07-11"
+      link: https://anilist.co/anime/146984
+    - name: "Crimson Bow and Arrow"
+      original: "Shingeki no Kyojin Zenpen: Guren no Yumiya"
+      status: completed
+      format: Movie
+      finished: "2023-11-18"
+      link: https://anilist.co/anime/20691
+    - name: "Wings of Freedom"
+      original: "Shingeki no Kyojin Kouhen: Jiyuu no Tsubasa"
+      status: completed
+      format: Movie
+      finished: "2023-11-18"
+      link: https://anilist.co/anime/20692
+    - name: "The Roar of Awakening"
+      original: "Shingeki no Kyojin Season 2: Kakusei no Houkou"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/100465
+    - name: "Chronicle"
+      original: "Shingeki no Kyojin: Chronicle"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/119113
+    - name: "Bonus episodes"
+      original: "Shingeki no Kyojin OVA"
+      status: completed
+      format: OVA
+      episodes: 3
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/18397
+    - name: "No Regrets"
+      original: "Shingeki no Kyojin Gaiden: Kuinaki Sentaku"
+      status: completed
+      format: OVA
+      episodes: 2
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20811
+    - name: "Lost Girls"
+      original: "Shingeki no Kyojin: LOST GIRLS"
+      status: completed
+      format: OVA
+      episodes: 3
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/99634
+
+- title: "Banished from the Hero's Party, I Decided to Live a Quiet Life in the Countryside"
+  original: "Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni shimashita"
+  opinion: Enjoyed it
+  tags: [fantasy, romance, slice of life]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2024-01-16"
+      link: https://anilist.co/anime/126213
+    - name: "S2"
+      original: "Shin no Nakama ja Nai to Yuusha no Party wo Oidasareta node, Henkyou de Slow Life suru Koto ni shimashita 2nd"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-01-10"
+      finished: "2024-03-26"
+      link: https://anilist.co/anime/156131
+
+- title: "Barakamon"
+  opinion: Changed me
+  tags: [comedy, healing, art]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2026-06-29"
+  finished: "2026-06-30"
+  link: https://anilist.co/anime/20722
+
+- title: "Bartender: Glass of God"
+  original: "Bartender: Kami no Glass"
+  opinion: Enjoyed it
+  tags: [drama, bartending, healing]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-04-13"
+  finished: "2024-08-20"
+  link: https://anilist.co/anime/155890
+
+- title: "Beast Tamer"
+  original: "Yuusha Party wo Tsuihou Sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau"
+  opinion: Didn't like it
+  tags: [fantasy, adventure, found family]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-04-02"
+  link: https://anilist.co/anime/150695
+
+- title: "Berserk of Gluttony"
+  original: "Boushoku no Berserk"
+  opinion: Enjoyed it
+  tags: [fantasy, action, revenge]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-12-19"
+  link: https://anilist.co/anime/156039
+
+- title: "Beyond the Boundary"
+  original: "Kyoukai no Kanata"
+  opinion: Enjoyed it
+  tags: [supernatural, action, romance]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/18153
+
+- title: "Black Bullet"
+  opinion: Enjoyed it
+  tags: [sci-fi, action, dystopian]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/20457
+
+- title: "Black Clover"
+  opinion: Loved it
+  tags: [fantasy, magic, action]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 170
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/97940
+    - name: "Jump Festa 2016"
+      original: "Black Clover: Jump Festa 2016 Special"
+      status: completed
+      format: Special
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/87528
+    - name: "Sword of the Wizard King"
+      original: "Black Clover: Mahou Tei no Ken"
+      status: completed
+      format: Movie
+      finished: "2023-07-01"
+      link: https://anilist.co/anime/131680
+
+- title: "Black Summoner"
+  original: "Kuro no Shoukanshi"
+  opinion: Didn't like it
+  tags: [isekai, fantasy, action]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/145260
+
+- title: "Blue Box"
+  original: "Ao no Hako"
+  opinion: Enjoyed it
+  tags: [romance, sports, school]
+  status: completed
+  format: ONA
+  episodes: 25
+  started: "2025-08-01"
+  finished: "2025-08-09"
+  link: https://anilist.co/anime/170942
+
+- title: "Blue Exorcist"
+  original: "Ao no Exorcist"
+  opinion: Enjoyed it
+  tags: [supernatural, action, demons]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/9919
+    - name: "Kyoto Saga"
+      original: "Ao no Exorcist: Kyoto Fujouou-hen"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21861
+    - name: "Shimane Illuminati Saga"
+      original: "Ao no Exorcist: Shimane Illuminati-hen"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-01-07"
+      finished: "2024-03-25"
+      link: https://anilist.co/anime/158931
+    - name: "Beyond the Snow Saga"
+      original: "Ao no Exorcist: Yuki no Hate-hen"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-10-06"
+      finished: "2025-02-24"
+      link: https://anilist.co/anime/176311
+    - name: "The Blue Night Saga"
+      original: "Ao no Exorcist: Yosuga-hen"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2025-01-23"
+      finished: "2025-04-13"
+      link: https://anilist.co/anime/185880
+
+- title: "Blue Literature Series"
+  original: "Aoi Bungaku Series"
+  opinion: Enjoyed it
+  tags: [psychological, literary, drama]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-03-28"
+  finished: "2024-08-20"
+  link: https://anilist.co/anime/7193
+
+- title: "Blue Lock"
+  opinion: Enjoyed it
+  tags: [sports, psychological, football]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 24
+      started: "2023-03-27"
+      finished: "2023-03-27"
+      link: https://anilist.co/anime/137822
+    - name: "S2 - vs. U-20 Japan"
+      original: "Blue Lock VS. U-20 JAPAN"
+      status: dropped
+      format: TV
+      episodes: 14
+      progress: 5
+      started: "2024-10-06"
+      link: https://anilist.co/anime/163146
+
+- title: "Blue Spring Ride"
+  original: "Ao Haru Ride"
+  opinion: Enjoyed it
+  tags: [romance, school, drama]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/20596
+
+- title: "Bottom-Tier Character Tomozaki"
+  original: "Jaku-Chara Tomozaki-kun"
+  opinion: Enjoyed it
+  tags: [school, gaming, self-improvement]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-10-30"
+      link: https://anilist.co/anime/112443
+    - name: "S2"
+      original: "Jaku-Chara Tomozaki-kun 2nd STAGE"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2024-01-07"
+      finished: "2024-03-31"
+      link: https://anilist.co/anime/143866
+
+- title: "Btooom!"
+  original: "BTOOOM!"
+  opinion: Enjoyed it
+  tags: [survival, psychological, action]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-29"
+  link: https://anilist.co/anime/14345
+
+- title: "Bucchigiri?!"
+  original: "BUCCHIGIRI?!"
+  opinion: Enjoyed it
+  tags: [action, delinquents, supernatural]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-03-24"
+  finished: "2024-04-11"
+  link: https://anilist.co/anime/165254
+
+- title: "Bungo Stray Dogs"
+  original: "Bungou Stray Dogs"
+  opinion: Didn't like it
+  tags: [supernatural, mystery, crime]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/21311
+
+- title: "Call of the Night"
+  original: "Yofukashi no Uta"
+  opinion: Loved it
+  tags: [supernatural, romance, nightlife]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/141391
+
+- title: "Campfire Cooking in Another World with My Absurd Skill"
+  original: "Tondemo Skill de Isekai Hourou Meshi"
+  opinion: Enjoyed it
+  tags: [isekai, cooking, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-04-03"
+  link: https://anilist.co/anime/156067
+
+- title: "Cautious Hero: The Hero Is Overpowered but Overly Cautious"
+  original: "Shinchou Yuusha: Kono Yuusha ga Ore TUEEE Kuse ni Shinchou Sugiru"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, fantasy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/105156
+
+- title: "Chainsaw Man"
+  opinion: Changed me
+  tags: [action, horror, supernatural]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/127230
+    - name: "Reze Arc"
+      original: "Chainsaw Man: Reze-hen"
+      status: completed
+      format: Movie
+      finished: "2025-12-27"
+      link: https://anilist.co/anime/171627
+
+- title: "Charlotte"
+  opinion: Enjoyed it
+  tags: [supernatural, school, drama]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2026-07-06"
+  finished: "2026-07-06"
+  link: https://anilist.co/anime/20997
+
+- title: "Chillin' in Another World with Level 2 Super Cheat Powers"
+  original: "Lv2 Kara Cheat datta Moto Yuusha Kouho no Mattari Isekai Life"
+  opinion: Didn't like it
+  tags: [isekai, fantasy, romance]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-07-12"
+  link: https://anilist.co/anime/170130
+
+- title: "Chivalry of a Failed Knight"
+  original: "Rakudai Kishi no Cavalry"
+  opinion: Didn't like it
+  tags: [fantasy, romance, school]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/21092
+
+- title: "Clannad"
+  original: "CLANNAD"
+  tags: [romance, drama, family]
+  parts:
+    - name: "S1"
+      status: planned
+      format: TV
+      episodes: 23
+      link: https://anilist.co/anime/2167
+    - name: "After Story"
+      original: "CLANNAD: After Story"
+      status: planned
+      format: TV
+      episodes: 24
+      started: "2026-05-28"
+      link: https://anilist.co/anime/4181
+      check_date: true
+
+- title: "Classroom of the Elite"
+  original: "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e"
+  opinion: Loved it
+  tags: [psychological, strategy, school]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/98659
+    - name: "S2"
+      original: "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 2nd Season"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/145545
+    - name: "S3"
+      original: "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 3rd Season"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2024-01-07"
+      link: https://anilist.co/anime/146066
+    - name: "S4"
+      original: "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e 4th Season 2-nensei-hen Ichi Gakki"
+      status: completed
+      format: TV
+      episodes: 16
+      started: "2026-05-28"
+      finished: "2026-08-25"
+      link: https://anilist.co/anime/180745
+
+- title: "Code Geass"
+  original: "Code Geass: Hangyaku no Lelouch"
+  opinion: Loved it
+  tags: [mecha, strategy, politics]
+  parts:
+    - name: "Lelouch of the Rebellion"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/1575
+    - name: "R2"
+      original: "Code Geass: Hangyaku no Lelouch R2"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/2904
+    - name: "Initiation"
+      original: "Code Geass: Hangyaku no Lelouch I - Koudou"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101811
+    - name: "Transgression"
+      original: "Code Geass: Hangyaku no Lelouch II - Handou"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101812
+    - name: "Glorification"
+      original: "Code Geass: Hangyaku no Lelouch III - Oudou"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101813
+    - name: "Lelouch of the Re;surrection"
+      original: "Code Geass: Fukkatsu no Lelouch"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/97880
+    - name: "Nunnally in Wonderland"
+      original: "Code Geass: Nunnally in Wonderland"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/12685
+
+- title: "Code Geass: Akito the Exiled"
+  original: "Code Geass: Boukoku no Akito"
+  opinion: Enjoyed it
+  tags: [mecha, war, politics]
+  parts:
+    - name: "Film 1"
+      original: "Code Geass: Boukoku no Akito 1 - Yokuryuu wa Maiorita"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/8888
+    - name: "Film 2"
+      original: "Code Geass: Boukoku no Akito 2 - Hikisakareshi Yokuryuu"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/15197
+    - name: "Film 3"
+      original: "Code Geass: Boukoku no Akito 3 - Kagayakumono Ten Yori Otsu"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/15199
+    - name: "Film 4"
+      original: "Code Geass: Boukoku no Akito 4 - Nikushimi no Kioku Kara"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/15201
+    - name: "Film 5"
+      original: "Code Geass: Boukoku no Akito Saishuushou - Itoshiki Mono-tachi e"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21178
+
+- title: "Code:Breaker"
+  original: "CØDE:BREAKER"
+  opinion: Didn't like it
+  tags: [supernatural, vigilantes, action]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/11703
+
+- title: "Combatants Will Be Dispatched!"
+  original: "Sentouin, Hakenshimasu!"
+  opinion: Enjoyed it
+  tags: [fantasy, comedy, satire]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-07-11"
+  finished: "2023-09-03"
+  link: https://anilist.co/anime/116588
+
+- title: "Daily Lives of High School Boys"
+  original: "Danshi Koukousei no Nichijou"
+  opinion: Changed me
+  tags: [comedy, school, friendship]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-06-22"
+  link: https://anilist.co/anime/11843
+
+- title: "Dandadan"
+  opinion: Loved it
+  tags: [supernatural, comedy, romance]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-10-06"
+      finished: "2025-01-23"
+      link: https://anilist.co/anime/171018
+    - name: "S2"
+      original: "Dandadan 2nd Season"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2025-08-09"
+      finished: "2025-08-19"
+      link: https://anilist.co/anime/185660
+
+- title: "Darker than Black: Beneath Cherry Blossoms in Full Bloom"
+  original: "DARKER THAN BLACK: Kuro no Keiyakusha - Sakura no Hana no Mankai no Shita"
+  opinion: Enjoyed it
+  tags: [supernatural, comedy]
+  status: completed
+  format: Special
+  episodes: 1
+  started: "2024-01-16"
+  finished: "2024-01-16"
+  link: https://anilist.co/anime/4182
+
+- title: "Darling in the Franxx"
+  opinion: Enjoyed it
+  tags: [mecha, romance, dystopian]
+  status: completed
+  format: TV
+  episodes: 24
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/99423
+
+- title: "Darwin's Game"
+  opinion: Enjoyed it
+  tags: [survival, supernatural, action]
+  status: completed
+  format: TV
+  episodes: 11
+  started: "2023-03-28"
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/105190
+
+- title: "Date A Live III"
+  opinion: Didn't like it
+  tags: [sci-fi, romance, harem]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/100722
+
+- title: "Days with My Stepsister"
+  original: "Gimai Seikatsu"
+  opinion: Enjoyed it
+  tags: [romance, drama, family]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-13"
+  finished: "2024-09-25"
+  link: https://anilist.co/anime/152681
+
+- title: "Dead Mount Death Play"
+  opinion: Enjoyed it
+  tags: [reverse isekai, supernatural, crime]
+  parts:
+    - name: "Part 1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-04-18"
+      finished: "2023-07-01"
+      link: https://anilist.co/anime/157198
+    - name: "Part 2"
+      original: "Dead Mount Death Play Part 2"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-10-12"
+      finished: "2023-12-19"
+      link: https://anilist.co/anime/162803
+
+- title: "Deadman Wonderland"
+  opinion: Enjoyed it
+  tags: [horror, survival, action]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/6880
+
+- title: "Death March to the Parallel World Rhapsody"
+  original: "Death March Kara Hajimaru Isekai Kyousoukyoku"
+  opinion: Didn't like it
+  tags: [isekai, fantasy, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/97907
+
+- title: "Death Note"
+  original: "DEATH NOTE"
+  opinion: Changed me
+  tags: [psychological, thriller, crime]
+  status: completed
+  format: TV
+  episodes: 37
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/1535
+
+- title: "Death Parade"
+  opinion: Enjoyed it
+  tags: [psychological, philosophical, afterlife]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-04-01"
+  link: https://anilist.co/anime/20931
+
+- title: "Delicious in Dungeon"
+  original: "Dungeon Meshi"
+  opinion: Enjoyed it
+  tags: [fantasy, cooking, adventure]
+  status: completed
+  format: TV
+  episodes: 24
+  started: "2024-01-10"
+  finished: "2024-07-01"
+  link: https://anilist.co/anime/153518
+
+- title: "Demon King Daimao"
+  original: "Ichiban Ushiro no Daimaou"
+  opinion: Enjoyed it
+  tags: [fantasy, comedy, magic]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/7088
+
+- title: "Demon Slayer: Kimetsu no Yaiba"
+  original: "Kimetsu no Yaiba"
+  opinion: Enjoyed it
+  tags: [supernatural, action, family]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 26
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101922
+    - name: "Mugen Train Arc"
+      original: "Kimetsu no Yaiba: Mugen Ressha-hen (TV)"
+      status: completed
+      format: TV
+      episodes: 7
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/129874
+    - name: "Entertainment District Arc"
+      original: "Kimetsu no Yaiba: Yuukaku-hen"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/142329
+    - name: "Swordsmith Village Arc"
+      original: "Kimetsu no Yaiba: Katanakaji no Sato-hen"
+      status: completed
+      format: TV
+      episodes: 11
+      started: "2023-04-18"
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/145139
+    - name: "Hashira Training Arc"
+      original: "Kimetsu no Yaiba: Hashira Geiko-hen"
+      status: completed
+      format: TV
+      episodes: 8
+      finished: "2024-08-03"
+      link: https://anilist.co/anime/166240
+    - name: "Mugen Train"
+      original: "Kimetsu no Yaiba: Mugen Ressha-hen"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/112151
+
+- title: "Denki-Gai"
+  original: "Denki-Gai no Honya-san"
+  opinion: Loved it
+  tags: [comedy, workplace, otaku]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-10-26"
+  finished: "2025-07-30"
+  link: https://anilist.co/anime/20710
+
+- title: "Domestic Girlfriend"
+  original: "Domestic na Kanojo"
+  opinion: Enjoyed it
+  tags: [romance, drama, family]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/103139
+
+- title: "Dororo"
+  tags: [samurai, supernatural, tragedy]
+  status: planned
+  format: TV
+  episodes: 24
+  link: https://anilist.co/anime/101347
+
+- title: "Dr. Stone"
+  original: "Dr. STONE"
+  opinion: Loved it
+  tags: [sci-fi, survival, science]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 24
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/105333
+    - name: "Stone Wars"
+      original: "Dr. STONE: STONE WARS"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/113936
+    - name: "New World, part 1"
+      original: "Dr. STONE: NEW WORLD"
+      status: completed
+      format: TV
+      episodes: 11
+      started: "2023-04-09"
+      finished: "2024-03-21"
+      link: https://anilist.co/anime/131518
+    - name: "New World, part 2"
+      original: "Dr. STONE: NEW WORLD Part 2"
+      status: completed
+      format: TV
+      episodes: 11
+      started: "2023-10-24"
+      finished: "2024-03-21"
+      link: https://anilist.co/anime/162670
+    - name: "Science Future, part 1"
+      original: "Dr. STONE: SCIENCE FUTURE"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2025-01-23"
+      finished: "2025-05-29"
+      link: https://anilist.co/anime/172019
+
+- title: "Durarara!! ×2 The Second Arc: Lovey-Dovey Chatter"
+  original: "Durarara!!×2 Ten: Onoroke Chakapoko"
+  opinion: Enjoyed it
+  tags: [supernatural, romance, comedy]
+  status: completed
+  format: Special
+  episodes: 1
+  started: "2023-07-11"
+  finished: "2023-07-18"
+  link: https://anilist.co/anime/21331
+
+- title: "Durarara!! Specials"
+  opinion: Enjoyed it
+  tags: [supernatural, urban, comedy]
+  status: completed
+  format: Special
+  episodes: 2
+  started: "2023-07-11"
+  finished: "2023-07-18"
+  link: https://anilist.co/anime/8408
+
+- title: "Eden of the East"
+  original: "Higashi no Eden"
+  opinion: Didn't like it
+  tags: [mystery, thriller, politics]
+  status: completed
+  format: TV
+  episodes: 11
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/5630
+
+- title: "Elfen Lied"
+  opinion: Enjoyed it
+  tags: [horror, psychological, tragedy]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2026-03-13"
+  finished: "2026-03-16"
+  link: https://anilist.co/anime/226
+
+- title: "Engage Kiss"
+  opinion: Enjoyed it
+  tags: [supernatural, action, romance]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/146625
+
+- title: "Erased"
+  original: "Boku dake ga Inai Machi"
+  opinion: Loved it
+  tags: [mystery, thriller, time travel]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/21234
+
+- title: "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest"
+  original: "Fuguushoku [Kanteishi] ga Jitsu wa Saikyou Datta: Naraku de Kitaeta Saikyou no [Shingan] de Musou Suru"
+  tags: [fantasy, adventure, underdog]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 5
+  link: https://anilist.co/anime/178548
+
+- title: "Failure Frame: I Became the Strongest and Annihilated Everything with Low-Level Spells"
+  original: "Hazure Waku no [Joutai Ijou Skill] de Saikyou ni Natta Ore ga Subete wo Juurin Suru made"
+  opinion: Enjoyed it
+  tags: [isekai, revenge, fantasy]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-13"
+  finished: "2024-09-28"
+  link: https://anilist.co/anime/173694
+
+- title: "Farming Life in Another World"
+  original: "Isekai Nonbiri Nouka"
+  opinion: Enjoyed it
+  tags: [isekai, farming, community]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-30"
+  link: https://anilist.co/anime/146850
+
+- title: "Fight Song"
+  opinion: Loved it
+  tags: [music]
+  status: completed
+  format: Music video
+  finished: "2025-04-13"
+  link: https://anilist.co/anime/159110
+
+- title: "Food Wars! Shokugeki no Soma"
+  original: "Shokugeki no Souma"
+  opinion: Changed me
+  tags: [cooking, comedy, competition]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 24
+      started: "2023-07-26"
+      finished: "2023-08-08"
+      link: https://anilist.co/anime/20923
+    - name: "S2"
+      original: "Shokugeki no Souma: Ni no Sara"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-07-26"
+      link: https://anilist.co/anime/21518
+    - name: "S3, part 1"
+      original: "Shokugeki no Souma: San no Sara"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-07-26"
+      finished: "2023-08-08"
+      link: https://anilist.co/anime/99255
+    - name: "S3, part 2"
+      original: "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-08-08"
+      link: https://anilist.co/anime/100773
+    - name: "S4"
+      original: "Shokugeki no Souma: Shin no Sara"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-07-26"
+      finished: "2023-08-08"
+      link: https://anilist.co/anime/109963
+    - name: "S5"
+      original: "Shokugeki no Souma: Gou no Sara"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2023-07-26"
+      finished: "2023-08-08"
+      link: https://anilist.co/anime/114043
+    - name: "S2 extras"
+      original: "Shokugeki no Souma: Ni no Sara OVA"
+      status: completed
+      format: OVA
+      episodes: 2
+      finished: "2023-08-08"
+      link: https://anilist.co/anime/98702
+
+- title: "Fool Night"
+  opinion: Enjoyed it
+  tags: [sci-fi, dystopian, drama]
+  status: completed
+  format: ONA
+  episodes: 12
+  started: "2026-12-01"
+  finished: "2026-12-06"
+  link: https://anilist.co/anime/213457
+
+- title: "Frieren: Beyond Journey's End"
+  original: "Sousou no Frieren"
+  opinion: Changed me
+  tags: [fantasy, adventure, grief]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 28
+      started: "2023-10-06"
+      finished: "2024-02-27"
+      link: https://anilist.co/anime/154587
+    - name: "S2"
+      original: "Sousou no Frieren 2nd Season"
+      status: completed
+      format: TV
+      episodes: 10
+      started: "2026-05-14"
+      finished: "2026-05-13"
+      link: https://anilist.co/anime/182255
+      check_date: true
+
+- title: "From Bureaucrat to Villainess: Dad's Been Reincarnated!"
+  original: "Akuyaku Reijou Tensei Oji-san"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, villainess]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2026-07-23"
+  link: https://anilist.co/anime/172453
+
+- title: "From Old Country Bumpkin to Master Swordsman"
+  original: "Katainaka no Ossan, Kensei ni Naru"
+  tags: [fantasy, swordplay, mentorship]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 5
+  started: "2026-07-16"
+  link: https://anilist.co/anime/179955
+
+- title: "From the New World"
+  original: "Shinsekai yori"
+  tags: [dystopian, psychological, mystery]
+  status: planned
+  format: TV
+  episodes: 25
+  link: https://anilist.co/anime/13125
+
+- title: "Full Dive: This Ultimate Next-Gen Full Dive RPG Is Even Shittier than Real Life!"
+  original: "Kyuukyoku Shinka Shita Full Dive RPG ga Genjitsu yori mo Kusogee Dattara"
+  opinion: Didn't like it
+  tags: [gaming, comedy, fantasy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/126791
+
+- title: "Fullmetal Alchemist"
+  original: "Hagane no Renkinjutsushi"
+  opinion: Changed me
+  tags: [fantasy, alchemy, drama]
+  status: completed
+  format: TV
+  episodes: 51
+  started: "2023-03-28"
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/121
+  edition: "original series"
+
+- title: "Fullmetal Alchemist: Brotherhood"
+  original: "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST"
+  opinion: Changed me
+  tags: [fantasy, alchemy, adventure]
+  status: completed
+  format: TV
+  episodes: 64
+  started: "2026-05-26"
+  finished: "2026-06-02"
+  link: https://anilist.co/anime/5114
+
+- title: "Gamers!"
+  opinion: Didn't like it
+  tags: [comedy, romance, gaming]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-20"
+  link: https://anilist.co/anime/97766
+
+- title: "Gate"
+  original: "GATE: Jieitai Kanochi nite, Kaku Tatakaeri"
+  opinion: Enjoyed it
+  tags: [isekai, military, fantasy]
+  parts:
+    - name: "Part 1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2024-01-16"
+      link: https://anilist.co/anime/20994
+    - name: "Part 2"
+      original: "GATE: Jieitai Kanochi nite, Kaku Tatakaeri Part 2"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-01-16"
+      finished: "2024-01-20"
+      link: https://anilist.co/anime/21364
+
+- title: "Goblin Slayer"
+  opinion: Enjoyed it
+  tags: [fantasy, action, survival]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101165
+    - name: "S2"
+      original: "Goblin Slayer II"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-12-24"
+      link: https://anilist.co/anime/129188
+
+- title: "Golden Boy"
+  original: "GOLDEN BOY: Sasurai no Obenkyou Yarou"
+  opinion: Changed me
+  tags: [comedy, travel, ecchi]
+  status: completed
+  format: OVA
+  episodes: 6
+  started: "2026-09-30"
+  finished: "2026-09-30"
+  link: https://anilist.co/anime/268
+
+- title: "Golden Time"
+  opinion: Enjoyed it
+  tags: [romance, drama, college]
+  status: completed
+  format: TV
+  episodes: 24
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/17895
+
+- title: "Goodbye, Dragon Life"
+  original: "Sayounara Ryuusei Konnichiwa Jinsei"
+  opinion: Didn't like it
+  tags: [fantasy, reincarnation, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2025-01-23"
+  link: https://anilist.co/anime/176053
+
+- title: "Grand Blue Dreaming"
+  original: "Grand Blue"
+  opinion: Loved it
+  tags: [comedy, college, diving]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/100922
+
+- title: "Grandpa and Grandma Turn Young Again"
+  original: "Jii-san Baa-san Wakagaeru"
+  opinion: Enjoyed it
+  tags: [comedy, romance, family]
+  status: completed
+  format: TV
+  episodes: 11
+  started: "2024-04-08"
+  finished: "2024-08-20"
+  link: https://anilist.co/anime/168138
+
+- title: "Grimgar, Ashes and Illusions"
+  original: "Hai to Gensou no Grimgar"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, survival]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-12-14"
+  finished: "2025-05-18"
+  link: https://anilist.co/anime/21428
+
+- title: "Haikyu!! To the Top (part 2)"
+  original: "Haikyuu!! TO THE TOP 2"
+  opinion: Enjoyed it
+  tags: [sports, volleyball, teamwork]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-07-01"
+  finished: "2023-07-01"
+  link: https://anilist.co/anime/113538
+
+- title: "Hajime no Ippo: The Fighting!"
+  original: "Hajime no Ippo: THE FIGHTING!"
+  tags: [sports, boxing, comedy]
+  status: dropped
+  format: TV
+  episodes: 75
+  progress: 47
+  started: "2026-12-01"
+  link: https://anilist.co/anime/263
+
+- title: "Handa-kun"
+  opinion: Loved it
+  tags: [comedy, school, misunderstandings]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-23"
+  link: https://anilist.co/anime/21626
+
+- title: "Handyman Saitou in Another World"
+  original: "Benriya Saitou-san, Isekai ni Iku"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-04-03"
+  link: https://anilist.co/anime/144092
+
+- title: "Harem in the Labyrinth of Another World"
+  original: "Isekai Meikyuu de Harem wo"
+  opinion: Didn't like it
+  tags: [isekai, dungeons, harem]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/127090
+
+- title: "Haven't You Heard? I'm Sakamoto"
+  original: "Sakamoto desu ga?"
+  opinion: Enjoyed it
+  tags: [comedy, school, absurdism]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/21595
+
+- title: "Headhunted to Another World: From Salaryman to Big Four!"
+  original: "Salaryman ga Isekai ni Ittara Shitennou ni Natta Hanashi"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, workplace]
+  status: completed
+  format: ONA
+  episodes: 12
+  started: "2025-01-25"
+  finished: "2025-03-22"
+  link: https://anilist.co/anime/179689
+
+- title: "Heavenly Delusion"
+  original: "Tengoku Daimakyou"
+  opinion: Changed me
+  tags: [sci-fi, mystery, dystopian]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-04-09"
+  link: https://anilist.co/anime/155783
+
+- title: "Hell's Paradise"
+  original: "Jigokuraku"
+  opinion: Loved it
+  tags: [action, supernatural, survival]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-04-04"
+  link: https://anilist.co/anime/128893
+
+- title: "Higehiro: After Being Rejected, I Shaved and Took in a High School Runaway"
+  original: "Hige wo Soru. Soshite Joshikousei wo Hirou."
+  opinion: Enjoyed it
+  tags: [drama, romance, healing]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2023-03-28"
+  finished: "2025-07-13"
+  link: https://anilist.co/anime/114232
+
+- title: "Horimiya"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/124080
+    - name: "The Missing Pieces"
+      original: "Horimiya: piece"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2023-07-09"
+      finished: "2023-12-22"
+      link: https://anilist.co/anime/163132
+
+- title: "How a Realist Hero Rebuilt the Kingdom"
+  original: "Genjitsu Shugi Yuusha no Oukoku Saikenki"
+  opinion: Enjoyed it
+  tags: [isekai, politics, strategy]
+  parts:
+    - name: "Part 1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/117612
+    - name: "Part 2"
+      original: "Genjitsu Shugi Yuusha no Oukoku Saikenki Part 2"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/139648
+
+- title: "How Not to Summon a Demon Lord"
+  original: "Isekai Maou to Shoukan Shoujo no Dorei Majutsu"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, harem]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101004
+    - name: "S2"
+      original: "Isekai Maou to Shoukan Shoujo no Dorei Majutsu Ω"
+      status: completed
+      format: TV
+      episodes: 10
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/117448
+
+- title: "How to Eat Life"
+  original: "Inochi no Tabekata"
+  opinion: Loved it
+  tags: [music]
+  status: completed
+  format: Music video
+  finished: "2025-04-13"
+  link: https://anilist.co/anime/118857
+
+- title: "Hunter × Hunter"
+  original: "HUNTER×HUNTER"
+  opinion: Enjoyed it
+  tags: [adventure, fantasy, action]
+  status: completed
+  format: TV
+  episodes: 62
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/136
+  edition: "original series"
+
+- title: "Hunter × Hunter (2011)"
+  original: "HUNTER×HUNTER (2011)"
+  opinion: Enjoyed it
+  tags: [adventure, fantasy, action]
+  status: completed
+  format: TV
+  episodes: 148
+  started: "2024-10-05"
+  finished: "2023-07-11"
+  link: https://anilist.co/anime/11061
+  check_date: true
+
+- title: "Hunter × Hunter films"
+  original: "HUNTER×HUNTER"
+  opinion: Enjoyed it
+  tags: [adventure, fantasy, action]
+  parts:
+    - name: "Phantom Rouge"
+      original: "HUNTER×HUNTER: Phantom Rouge"
+      status: completed
+      format: Movie
+      started: "2023-07-11"
+      finished: "2023-07-18"
+      link: https://anilist.co/anime/13271
+    - name: "The Last Mission"
+      original: "HUNTER×HUNTER: THE LAST MISSION"
+      status: completed
+      format: Movie
+      started: "2023-07-11"
+      finished: "2023-08-20"
+      link: https://anilist.co/anime/19951
+
+- title: "Hyouka"
+  opinion: Enjoyed it
+  tags: [mystery, school, friendship]
+  status: completed
+  format: TV
+  episodes: 22
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/12189
+
+- title: "I Can't Understand What My Husband Is Saying"
+  original: "Danna ga Nani wo Itteiru ka Wakaranai Ken"
+  opinion: Changed me
+  tags: [comedy, marriage, otaku]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV short
+      episodes: 13
+      started: "2023-10-26"
+      finished: "2023-10-26"
+      link: https://anilist.co/anime/20735
+    - name: "S2"
+      original: "Danna ga Nani wo Itteiru ka Wakaranai Ken 2-sure-me"
+      status: completed
+      format: TV short
+      episodes: 13
+      started: "2023-10-26"
+      finished: "2023-10-28"
+      link: https://anilist.co/anime/21000
+
+- title: "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too"
+  original: "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, school]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2023-04-04"
+  finished: "2023-06-22"
+  link: https://anilist.co/anime/153845
+
+- title: "I Made Friends with the Second Prettiest Girl in My Class"
+  original: "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta"
+  opinion: Changed me
+  tags: [romance, school, friendship]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2026-07-15"
+  finished: "2026-07-18"
+  link: https://anilist.co/anime/169580
+
+- title: "I Parry Everything"
+  original: "Ore wa Subete wo [Parry] Suru: Gyaku Kanchigai no Sekai Saikyou wa Boukensha ni Naritai"
+  opinion: Enjoyed it
+  tags: [fantasy, adventure, comedy]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-13"
+  finished: "2024-09-24"
+  link: https://anilist.co/anime/170695
+
+- title: "I Want to Eat Your Pancreas"
+  original: "Kimi no Suizou wo Tabetai"
+  opinion: Loved it
+  tags: [drama, romance, grief]
+  status: completed
+  format: Movie
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/99750
+
+- title: "I Was Reincarnated as the 7th Prince So I Can Take My Time Perfecting My Magical Ability"
+  original: "Tensei Shitara Dai Nana Ouji Datta node, Kimamani Majutsu wo Kiwamemasu"
+  opinion: Enjoyed it
+  tags: [fantasy, magic, reincarnation]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-04-08"
+  finished: "2024-07-04"
+  link: https://anilist.co/anime/156415
+
+- title: "Idol"
+  opinion: Changed me
+  tags: [music]
+  status: completed
+  format: Music video
+  finished: "2025-04-13"
+  link: https://anilist.co/anime/164117
+
+- title: "I'm Giving the Disgraced Noble Lady I Rescued a Crash Course in Naughtiness"
+  original: "Konyaku Haki sareta Reijou wo Hirotta Ore ga, Ikenai Koto wo Oshiekomu"
+  opinion: Didn't like it
+  tags: [fantasy, romance, comedy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-12-22"
+  link: https://anilist.co/anime/154214
+
+- title: "I'm Quitting Heroing"
+  original: "Yuusha, Yamemasu"
+  opinion: Didn't like it
+  tags: [fantasy, comedy, redemption]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-10-26"
+  finished: "2023-11-16"
+  link: https://anilist.co/anime/140457
+
+- title: "I'm Standing on a Million Lives"
+  original: "100-man no Inochi no Ue ni Ore wa Tatteiru"
+  opinion: Enjoyed it
+  tags: [isekai, survival, fantasy]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-10-22"
+      finished: "2023-10-24"
+      link: https://anilist.co/anime/116242
+    - name: "S2"
+      original: "100-man no Inochi no Ue ni Ore wa Tatteiru 2nd Season"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-10-26"
+      link: https://anilist.co/anime/127366
+
+- title: "In Another World with My Smartphone"
+  original: "Isekai wa Smartphone to Tomo ni."
+  opinion: Enjoyed it
+  tags: [isekai, comedy, harem]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-04-03"
+  link: https://anilist.co/anime/98491
+
+- title: "Inuyashiki Last Hero"
+  original: "Inuyashiki"
+  opinion: Loved it
+  tags: [sci-fi, psychological, superheroes]
+  status: completed
+  format: TV
+  episodes: 11
+  started: "2026-07-16"
+  finished: "2026-07-18"
+  link: https://anilist.co/anime/97922
+
+- title: "Is It Wrong to Try to Pick Up Girls in a Dungeon?"
+  original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka"
+  opinion: Loved it
+  tags: [fantasy, adventure, dungeons]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20920
+    - name: "S2"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101167
+    - name: "S3"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka III"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/112124
+    - name: "S4, part 1"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou Meikyuu-hen"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/129196
+    - name: "S4, part 2"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka IV: Shin Shou Yakusai-hen"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2023-03-29"
+      link: https://anilist.co/anime/155211
+    - name: "S5"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka V: Houjou no Megami-hen"
+      status: completed
+      format: ONA
+      episodes: 15
+      started: "2024-10-06"
+      finished: "2025-01-23"
+      link: https://anilist.co/anime/170732
+    - name: "S1 extra"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka: Dungeon ni Onsen wo Motomeru no wa Machigatteiru Darou ka"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21660
+    - name: "S2 extra"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II: Mujintou ni Yakusou wo Motomeru no wa Machigatteiru Darou ka"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/112125
+    - name: "S3 extra"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka III OVA"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/127368
+    - name: "Arrow of the Orion"
+      original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka: Orion no Ya"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101166
+
+- title: "Isekai Cheat Magician"
+  opinion: Didn't like it
+  tags: [isekai, magic, fantasy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/101547
+
+- title: "Ishura"
+  opinion: Enjoyed it
+  tags: [fantasy, action, politics]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-01-10"
+      finished: "2024-03-23"
+      link: https://anilist.co/anime/161476
+    - name: "S2"
+      original: "Ishura 2nd Season"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2025-01-23"
+      finished: "2025-02-26"
+      link: https://anilist.co/anime/176234
+
+- title: "I've Somehow Gotten Stronger When I Improved My Farm-Related Skills"
+  original: "Noumin Kanren no Skill Bakka Agetetara Naze ka Tsuyoku Natta."
+  opinion: Didn't like it
+  tags: [fantasy, comedy, farming]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/145815
+
+- title: "Josee, the Tiger and the Fish"
+  original: "Josee to Tora to Sakanatachi"
+  opinion: Changed me
+  tags: [romance, drama, disability]
+  status: completed
+  format: Movie
+  started: "2026-08-04"
+  finished: "2026-08-04"
+  link: https://anilist.co/anime/113596
+
+- title: "Jujutsu Kaisen"
+  opinion: Loved it
+  tags: [action, supernatural, horror]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 24
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/113415
+    - name: "S2"
+      original: "Jujutsu Kaisen 2nd Season"
+      status: completed
+      format: TV
+      episodes: 23
+      finished: "2023-07-09"
+      link: https://anilist.co/anime/145064
+    - name: "Jujutsu Kaisen 0"
+      original: "Jujutsu Kaisen 0"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/131573
+
+- title: "K"
+  opinion: Enjoyed it
+  tags: [supernatural, action, mystery]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2024-01-21"
+  link: https://anilist.co/anime/14467
+
+- title: "Kaguya-sama: Love Is War"
+  original: "Kaguya-sama wa Kokurasetai"
+  opinion: Changed me
+  tags: [romance, comedy, psychological]
+  parts:
+    - name: "S1"
+      original: "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-08-20"
+      link: https://anilist.co/anime/101921
+    - name: "S2"
+      original: "Kaguya-sama wa Kokurasetai?: Tensaitachi no Renai Zunousen"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-07-11"
+      finished: "2023-08-20"
+      link: https://anilist.co/anime/112641
+    - name: "S3 - Ultra Romantic"
+      original: "Kaguya-sama wa Kokurasetai: Ultra Romantic"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2023-07-11"
+      finished: "2023-08-20"
+      link: https://anilist.co/anime/125367
+    - name: "The First Kiss That Never Ends"
+      original: "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai"
+      status: completed
+      format: TV
+      episodes: 4
+      progress: 1
+      finished: "2023-08-20"
+      link: https://anilist.co/anime/151384
+    - name: "Bonus episode"
+      original: "Kaguya-sama wa Kokurasetai: Tensaitachi no Renai Zunousen OVA"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-08-20"
+      link: https://anilist.co/anime/125368
+    - name: "Ultra Romantic teaser"
+      original: "Kaguya-sama wa Kokurasetai: Ultra Romantic 3rd Season Teaser PV - Ishigami Yuu wa Kataritai"
+      status: completed
+      format: ONA
+      episodes: 1
+      finished: "2023-08-20"
+      link: https://anilist.co/anime/165557
+
+- title: "Kaiju No. 8"
+  original: "Kaijuu 8-gou"
+  opinion: Enjoyed it
+  tags: [sci-fi, action, monsters]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-04-22"
+  finished: "2024-08-03"
+  link: https://anilist.co/anime/153288
+
+- title: "KamiKatsu: Working for God in a Godless World"
+  original: "Kaminaki Sekai no Kamisama Katsudou"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, religion]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-04-09"
+  finished: "2023-07-01"
+  link: https://anilist.co/anime/148048
+
+- title: "Kino's Journey: The Beautiful World"
+  original: "Kino no Tabi: the Beautiful World"
+  opinion: Enjoyed it
+  tags: [adventure, philosophical, travel]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2026-08-27"
+  link: https://anilist.co/anime/486
+
+- title: "KonoSuba: God's Blessing on This Wonderful World!"
+  original: "Kono Subarashii Sekai ni Shukufuku wo!"
+  opinion: Loved it
+  tags: [isekai, comedy, adventure]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 10
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21202
+    - name: "S2"
+      original: "Kono Subarashii Sekai ni Shukufuku wo! 2"
+      status: completed
+      format: TV
+      episodes: 10
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21699
+    - name: "S3"
+      original: "Kono Subarashii Sekai ni Shukufuku wo! 3"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2024-07-01"
+      link: https://anilist.co/anime/136804
+    - name: "Bonus episode"
+      original: "Kono Subarashii Sekai ni Shukufuku wo!: Kono Subarashii Choker ni Shukufuku wo!"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21574
+    - name: "Legend of Crimson"
+      original: "Kono Subarashii Sekai ni Shukufuku wo! Kurenai Densetsu"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/102976
+
+- title: "Lazarus"
+  opinion: Enjoyed it
+  tags: [sci-fi, action, thriller]
+  status: completed
+  format: TV
+  episodes: 13
+  link: https://anilist.co/anime/167336
+
+- title: "Link Click"
+  original: "Shiguang Dailiren"
+  opinion: Changed me
+  tags: [supernatural, mystery, time travel]
+  parts:
+    - name: "S1"
+      status: completed
+      format: ONA
+      episodes: 11
+      finished: "2025-12-28"
+      link: https://anilist.co/anime/126403
+    - name: "S2"
+      original: "Shiguang Dailiren II"
+      status: completed
+      format: ONA
+      episodes: 12
+      started: "2025-12-28"
+      finished: "2025-12-28"
+      link: https://anilist.co/anime/136484
+    - name: "Special"
+      original: "Shiguang Dailiren Special"
+      status: completed
+      format: ONA
+      episodes: 1
+      finished: "2025-12-28"
+      link: https://anilist.co/anime/136145
+    - name: "Bridon Arc"
+      original: "Shiguang Dailiren: Yingdu Pian"
+      status: completed
+      format: ONA
+      episodes: 6
+      started: "2025-12-28"
+      finished: "2025-12-29"
+      link: https://anilist.co/anime/170166
+
+- title: "Log Horizon"
+  opinion: Enjoyed it
+  tags: [isekai, gaming, politics]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/17265
+    - name: "S2"
+      original: "Log Horizon 2"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20671
+
+- title: "Look Back"
+  opinion: Loved it
+  tags: [drama, art, friendship]
+  status: completed
+  format: Movie
+  finished: "2026-04-18"
+  link: https://anilist.co/anime/174788
+
+- title: "Love, Chunibyo & Other Delusions!"
+  original: "Chuunibyou demo Koi ga Shitai!"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/14741
+    - name: "S2"
+      original: "Chuunibyou demo Koi ga Shitai! Ren"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/18671
+    - name: "Take On Me"
+      original: "Chuunibyou demo Koi ga Shitai!: Take On Me"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/98762
+
+- title: "Love Unseen Beneath the Clear Night Sky"
+  original: "Toumei na Yoru ni Kakeru Kimi to, Me ni Mienai Koi wo Shita."
+  opinion: Changed me
+  tags: [romance, drama, disability]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2026-08-21"
+  finished: "2026-09-21"
+  link: https://anilist.co/anime/202269
+
+- title: "Magical Explorer"
+  original: "Magical★Explorer: Eroge no Yuujin Chara ni Tensei Shitakedo, Game Chishiki Tsukatte Jiyuu ni Ikiru"
+  opinion: Enjoyed it
+  tags: [isekai, gaming, fantasy]
+  status: completed
+  format: ONA
+  episodes: 13
+  started: "2026-10-20"
+  finished: "2026-12-30"
+  link: https://anilist.co/anime/169581
+  check_date: true
+
+- title: "Makeine: Too Many Losing Heroines!"
+  original: "Make Heroine ga Oosugiru!"
+  opinion: Loved it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-30"
+  finished: "2024-10-02"
+  link: https://anilist.co/anime/171457
+
+- title: "Maquia: When the Promised Flower Blooms"
+  original: "Sayonara no Asa ni Yakusoku no Hana wo Kazarou"
+  tags: [fantasy, drama, motherhood]
+  status: planned
+  format: Movie
+  link: https://anilist.co/anime/99457
+
+- title: "March Comes in Like a Lion"
+  original: "3-gatsu no Lion"
+  opinion: Loved it
+  tags: [drama, shogi, healing]
+  status: completed
+  format: TV
+  episodes: 22
+  finished: "2026-07-27"
+  link: https://anilist.co/anime/21366
+
+- title: "Marriage Toxin"
+  original: "MARRIAGETOXIN"
+  opinion: Enjoyed it
+  tags: [action, romance, comedy]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2026-06-20"
+  finished: "2026-07-31"
+  link: https://anilist.co/anime/199547
+
+- title: "Masamune-kun's Revenge"
+  original: "Masamune-kun no Revenge"
+  opinion: Enjoyed it
+  tags: [romance, comedy, revenge]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21857
+    - name: "Bonus episode"
+      original: "Masamune-kun no Revenge OVA"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101213
+
+- title: "Mashle: Magic and Muscles"
+  original: "MASHLE"
+  opinion: Loved it
+  tags: [fantasy, comedy, magic]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-04-09"
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/151801
+    - name: "S2"
+      original: "MASHLE: Kami Shinkakusha Kouho Senbatsu Shiken-hen"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-01-07"
+      finished: "2024-03-31"
+      link: https://anilist.co/anime/166610
+
+- title: "Mob Psycho 100"
+  opinion: Loved it
+  tags: [supernatural, comedy, growth]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/21507
+    - name: "S2"
+      original: "Mob Psycho 100 II"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/101338
+    - name: "S3"
+      original: "Mob Psycho 100 III"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/140439
+
+- title: "Monthly Girls' Nozaki-kun"
+  original: "Gekkan Shoujo Nozaki-kun"
+  opinion: Loved it
+  tags: [comedy, romance, manga]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-09-19"
+  link: https://anilist.co/anime/20668
+
+- title: "More Than a Married Couple, But Not Lovers."
+  original: "Fuufu Ijou, Koibito Miman."
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/141949
+
+- title: "Mr. Villain's Day Off"
+  original: "Kyuujitsu no Warumono-san"
+  opinion: Enjoyed it
+  tags: [comedy, healing, slice of life]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-01-10"
+  finished: "2024-03-26"
+  link: https://anilist.co/anime/162002
+
+- title: "Mushi-Shi"
+  original: "Mushishi"
+  tags: [supernatural, philosophical, folklore]
+  status: planned
+  format: TV
+  episodes: 26
+  link: https://anilist.co/anime/457
+
+- title: "Mushoku Tensei: Jobless Reincarnation"
+  original: "Mushoku Tensei: Isekai Ittara Honki Dasu"
+  opinion: Changed me
+  tags: [isekai, fantasy, reincarnation]
+  parts:
+    - name: "S1, part 1"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/108465
+    - name: "S1, part 2"
+      original: "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/127720
+    - name: "S2, part 1"
+      original: "Mushoku Tensei II: Isekai Ittara Honki Dasu"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2023-07-11"
+      finished: "2023-08-13"
+      link: https://anilist.co/anime/146065
+    - name: "S2, part 2"
+      original: "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-04-08"
+      finished: "2024-07-01"
+      link: https://anilist.co/anime/166873
+    - name: "S3"
+      original: "Mushoku Tensei III: Isekai Ittara Honki Dasu"
+      status: completed
+      format: TV
+      episodes: 14
+      started: "2026-07-10"
+      finished: "2026-09-28"
+      link: https://anilist.co/anime/178789
+
+- title: "My Dress-Up Darling"
+  original: "Sono Bisque Doll wa Koi wo Suru"
+  opinion: Enjoyed it
+  tags: [romance, comedy, cosplay]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/132405
+
+- title: "My Hero Academia"
+  original: "Boku no Hero Academia"
+  opinion: Loved it
+  tags: [superheroes, action, school]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21459
+    - name: "S2"
+      original: "Boku no Hero Academia 2"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21856
+    - name: "S3"
+      original: "Boku no Hero Academia 3"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/100166
+    - name: "S4"
+      original: "Boku no Hero Academia 4"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/104276
+    - name: "S5"
+      original: "Boku no Hero Academia 5"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/117193
+    - name: "S6"
+      original: "Boku no Hero Academia 6"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/139630
+    - name: "S7"
+      original: "Boku no Hero Academia 7"
+      status: completed
+      format: TV
+      episodes: 21
+      started: "2024-09-24"
+      finished: "2024-09-24"
+      link: https://anilist.co/anime/163139
+    - name: "Final Season"
+      original: "Boku no Hero Academia FINAL SEASON"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2026-03-01"
+      link: https://anilist.co/anime/182896
+    - name: "Two Heroes"
+      original: "Boku no Hero Academia THE MOVIE: Futari no Hero"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/100723
+    - name: "Heroes Rising"
+      original: "Boku no Hero Academia THE MOVIE: Heroes:Rising"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/108553
+    - name: "World Heroes' Mission"
+      original: "Boku no Hero Academia THE MOVIE: World Heroes' Mission"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/126659
+    - name: "Save! Rescue Training!"
+      original: "Boku no Hero Academia: Sukue! Kyuujo Kunren!"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/87486
+    - name: "Training of the Dead"
+      original: "Boku no Hero Academia: Training of the Dead"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/130183
+
+- title: "My Instant Death Ability Is So Overpowered, No One in This Other World Stands a Chance Against Me!"
+  original: "Sokushi Cheat ga Saikyou Sugite, Isekai no Yatsura ga Marude Aite ni Naranai n desu ga."
+  opinion: Enjoyed it
+  tags: [isekai, comedy, satire]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-01-07"
+  finished: "2024-03-23"
+  link: https://anilist.co/anime/158028
+
+- title: "My Isekai Life: I Gained a Second Character Class and Became the Strongest Sage in the World!"
+  original: "Tensei Kenja no Isekai Life: Daini no Shokugyou wo Ete, Sekai Saikyou ni Narimashita"
+  opinion: Didn't like it
+  tags: [isekai, fantasy, magic]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/129192
+
+- title: "My Mental Choices Are Completely Interfering with My School Romantic Comedy"
+  original: "Ore no Nounai Sentakushi ga, Gakuen Love Comedy wo Zenryoku de Jama Shiteiru"
+  opinion: Loved it
+  tags: [romance, comedy, supernatural]
+  status: completed
+  format: TV
+  episodes: 10
+  finished: "2023-09-23"
+  link: https://anilist.co/anime/19221
+
+- title: "My One-Hit Kill Sister"
+  original: "Isekai One Turn Kill Nee-san: Ane Douhan no Isekai Seikatsu Hajimemashita"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, fantasy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-07-11"
+  link: https://anilist.co/anime/146234
+
+- title: "My Stepmom's Daughter Is My Ex"
+  original: "Mamahaha no Tsurego ga Motokano datta"
+  opinion: Enjoyed it
+  tags: [romance, comedy, family]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/136934
+
+- title: "My Teen Romantic Comedy SNAFU"
+  original: "Yahari Ore no Seishun Love Come wa Machigatteiru."
+  opinion: Loved it
+  tags: [school, romance, psychological]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/14813
+    - name: "S2"
+      original: "Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20698
+    - name: "S3"
+      original: "Yahari Ore no Seishun Love Come wa Machigatteiru. Kan"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/108489
+    - name: "S1 extra"
+      original: "Yahari Ore no Seishun Love Come wa Machigatteiru.: Kochira to Shite mo Karera Kanojora no Yukusue ni Sachi Ookaran Koto wo Negawazaru wo Enai."
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/18753
+    - name: "S2 extra"
+      original: "Yahari Ore no Seishun Love Come wa Machigatteiru. Zoku: Kitto, Onnanoko wa Osatou to Spice to Suteki na Nanika de Dekiteiru"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21769
+
+- title: "Mysterious Disappearances"
+  original: "Kaii to Otome to Kamikakushi"
+  opinion: Didn't like it
+  tags: [supernatural, mystery, horror]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 3
+  link: https://anilist.co/anime/160090
+
+- title: "Naruto"
+  original: "NARUTO"
+  opinion: Changed me
+  tags: [action, adventure, ninja]
+  parts:
+    - name: "Original series"
+      status: completed
+      format: TV
+      episodes: 220
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20
+    - name: "Shippuden"
+      original: "NARUTO: Shippuuden"
+      status: completed
+      format: TV
+      episodes: 500
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/1735
+    - name: "Ninja Clash in the Land of Snow"
+      original: "NARUTO: Dai Katsugeki! Yuki Hime Ninpouchou Dattebayo!!"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/442
+    - name: "Legend of the Stone of Gelel"
+      original: "NARUTO: Dai Gekitotsu! Maboroshi no Chitei Iseki Dattebayo"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/936
+    - name: "Guardians of the Crescent Moon Kingdom"
+      original: "NARUTO: Dai Koufun! Mikazukijima no Animal Panic Dattebayo!"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/2144
+    - name: "Bonds"
+      original: "NARUTO: Shippuuden - Kizuna"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/4437
+    - name: "The Will of Fire"
+      original: "NARUTO: Shippuuden - Hi no Ishi wo Tsugu Mono"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/6325
+    - name: "The Lost Tower"
+      original: "NARUTO: Shippuuden - The Lost Tower"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/8246
+    - name: "Blood Prison"
+      original: "NARUTO: Blood Prison"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/10589
+    - name: "Naruto vs. Konohamaru"
+      original: "NARUTO: Honoo no Chuunin Shiken! Naruto vs Konohamaru!!"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/10686
+    - name: "Road to Ninja"
+      original: "ROAD TO NINJA: NARUTO THE MOVIE"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/13667
+    - name: "Find the Four-Leaf Red Clover!"
+      original: "NARUTO: Akaki Yotsuba no Clover wo Sagase"
+      status: completed
+      format: Special
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/761
+    - name: "Konoha Annual Sports Festival"
+      original: "NARUTO: Dai Katsugeki!! Yuki Hime Shinobu Houjou Dattebayo! Special: Konoha Annual Sports Festival"
+      status: completed
+      format: Special
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/2248
+    - name: "Sunny Side Battle!"
+      original: "NARUTO: Shippuuden - Sunny Side Battle!!!"
+      status: completed
+      format: Special
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/19511
+    - name: "The Genie and the Three Wishes"
+      original: "NARUTO: Soyokazeden - Naruto to Mashin to Mitsu no Onegai Dattebayo!!"
+      status: completed
+      format: Special
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/10659
+    - name: "Mission: Protect the Waterfall Village!"
+      original: "NARUTO: Takigakure no Shitou - Ore ga Eiyuu Dattebayo!"
+      status: completed
+      format: Special
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/594
+    - name: "The Cross Roads"
+      original: "NARUTO: THE CROSS ROADS"
+      status: completed
+      format: Special
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/7367
+    - name: "Jonin vs. Genin"
+      original: "NARUTO: Narutimate Hero 3: Tsui ni Gekitotsu! Jounin VS Genin!! Musabetsu Dairansen Taikai Kaisai!!"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/1074
+    - name: "Naruto × UT"
+      original: "NARUTO×UT"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/10075
+
+- title: "Natsume's Book of Friends"
+  original: "Natsume Yuujinchou"
+  opinion: Changed me
+  tags: [supernatural, healing, folklore]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2026-08-15"
+      finished: "2026-08-15"
+      link: https://anilist.co/anime/4081
+    - name: "S2"
+      original: "Zoku Natsume Yuujinchou"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2026-08-19"
+      finished: "2026-08-21"
+      link: https://anilist.co/anime/5300
+    - name: "S3"
+      original: "Natsume Yuujinchou San"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2026-08-20"
+      finished: "2026-08-21"
+      link: https://anilist.co/anime/10379
+    - name: "S4"
+      original: "Natsume Yuujinchou Shi"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2026-08-21"
+      finished: "2026-08-22"
+      link: https://anilist.co/anime/11665
+    - name: "S5"
+      original: "Natsume Yuujinchou Go"
+      status: planned
+      format: TV
+      episodes: 11
+      link: https://anilist.co/anime/21710
+    - name: "S6"
+      original: "Natsume Yuujinchou Roku"
+      status: planned
+      format: TV
+      episodes: 11
+      link: https://anilist.co/anime/97983
+    - name: "S7"
+      original: "Natsume Yuujinchou Shichi"
+      status: planned
+      format: TV
+      episodes: 12
+      link: https://anilist.co/anime/166611
+
+- title: "Neon Genesis Evangelion"
+  original: "Shin Seiki Evangelion"
+  opinion: Didn't like it
+  tags: [mecha, psychological, philosophical]
+  status: completed
+  format: TV
+  episodes: 26
+  finished: "2023-03-27"
+  link: https://anilist.co/anime/30
+
+- title: "Ningen Fushin: Adventurers Who Don't Believe in Humanity Will Save the World"
+  original: "Ningen Fushin no Boukensha-tachi ga Sekai wo Sukuu you desu"
+  opinion: Enjoyed it
+  tags: [fantasy, adventure, trust]
+  status: completed
+  format: ONA
+  episodes: 12
+  finished: "2023-07-01"
+  link: https://anilist.co/anime/137909
+
+- title: "Ninja Kamui"
+  opinion: Enjoyed it
+  tags: [action, ninja, revenge]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2024-03-24"
+  finished: "2024-05-18"
+  link: https://anilist.co/anime/151639
+
+- title: "No Game No Life"
+  opinion: Enjoyed it
+  tags: [isekai, gaming, strategy]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/19815
+    - name: "Zero"
+      original: "No Game No Life Zero"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21875
+
+- title: "No Longer Allowed in Another World"
+  original: "Isekai Shikkaku"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, satire]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-13"
+  finished: "2024-09-25"
+  link: https://anilist.co/anime/152137
+
+- title: "Noragami"
+  opinion: Enjoyed it
+  tags: [supernatural, action, comedy]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20447
+    - name: "S2 - Aragoto"
+      original: "Noragami ARAGOTO"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21128
+    - name: "S1 extras"
+      original: "Noragami OVA"
+      status: completed
+      format: OVA
+      episodes: 2
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20494
+    - name: "S2 extras"
+      original: "Noragami ARAGOTO OVA"
+      status: completed
+      format: OVA
+      episodes: 2
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/119941
+
+- title: "Odd Taxi"
+  opinion: Loved it
+  tags: [mystery, crime, drama]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2026-10-14"
+  finished: "2026-10-15"
+  link: https://anilist.co/anime/128547
+
+- title: "Oh Boy, Was I Wrong About Her"
+  original: "Tenkousaki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi datta Ken"
+  tags: [romance, school, friendship]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 8
+  started: "2026-08-21"
+  link: https://anilist.co/anime/169583
+
+- title: "One-Punch Man"
+  original: "One Punch Man"
+  opinion: Loved it
+  tags: [superheroes, action, satire]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21087
+    - name: "S2"
+      original: "One Punch Man 2"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/97668
+    - name: "Road to Hero"
+      original: "One Punch Man: Road to Hero"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21386
+
+- title: "Orange"
+  original: "orange"
+  opinion: Enjoyed it
+  tags: [romance, drama, time travel]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2024-03-24"
+      link: https://anilist.co/anime/21647
+    - name: "Future"
+      original: "orange: Mirai"
+      status: completed
+      format: Movie
+      finished: "2024-03-24"
+      link: https://anilist.co/anime/97669
+
+- title: "Orb: On the Movements of the Earth"
+  original: "Chi. Chikyuu no Undou ni Tsuite"
+  opinion: Changed me
+  tags: [historical, philosophical, astronomy]
+  status: completed
+  format: TV
+  episodes: 25
+  started: "2025-03-12"
+  finished: "2025-03-23"
+  link: https://anilist.co/anime/151514
+
+- title: "Osamake: Romcom Where the Childhood Friend Won't Lose"
+  original: "Osananajimi ga Zettai ni Makenai Love Kome"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-07-11"
+  finished: "2023-12-15"
+  link: https://anilist.co/anime/124675
+
+- title: "[Oshi no Ko]"
+  opinion: Loved it
+  tags: [drama, mystery, showbiz]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 11
+      started: "2023-04-18"
+      finished: "2023-04-29"
+      link: https://anilist.co/anime/150672
+    - name: "S2"
+      original: "[Oshi no Ko] 2nd Season"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2024-07-13"
+      link: https://anilist.co/anime/166531
+
+- title: "Our Dating Story: The Experienced You and The Inexperienced Me"
+  original: "Keikenzumi na Kimi to, Keiken Zero na Ore ga, Otsukiai suru Hanashi."
+  opinion: Didn't like it
+  tags: [romance, school, drama]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-12-25"
+  link: https://anilist.co/anime/154459
+
+- title: "Ours"
+  original: "Bokurano"
+  opinion: Enjoyed it
+  tags: [music]
+  status: completed
+  format: Music video
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/161981
+
+- title: "Paprika"
+  tags: [sci-fi, psychological, dreams]
+  status: planned
+  format: Movie
+  link: https://anilist.co/anime/1943
+
+- title: "Paranoia Agent"
+  original: "Mousou Dairinin"
+  opinion: Enjoyed it
+  tags: [psychological, mystery, satire]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2026-11-03"
+  finished: "2026-11-05"
+  link: https://anilist.co/anime/323
+
+- title: "Parasyte: The Maxim"
+  original: "Kiseijuu: Sei no Kakuritsu"
+  opinion: Loved it
+  tags: [sci-fi, horror, philosophical]
+  status: completed
+  format: TV
+  episodes: 24
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/20623
+
+- title: "Perfect Blue"
+  original: "PERFECT BLUE"
+  tags: [psychological, thriller, horror]
+  status: planned
+  format: Movie
+  link: https://anilist.co/anime/437
+
+- title: "Plastic Memories"
+  opinion: Enjoyed it
+  tags: [sci-fi, romance, grief]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/20872
+
+- title: "Prison School"
+  opinion: Changed me
+  tags: [comedy, school, ecchi]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-15"
+  link: https://anilist.co/anime/20807
+
+- title: "Pseudo Harem"
+  original: "Giji Harem"
+  opinion: Enjoyed it
+  tags: [romance, comedy, acting]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-13"
+  finished: "2024-10-09"
+  link: https://anilist.co/anime/163623
+
+- title: "Psycho-Pass"
+  original: "PSYCHO-PASS"
+  opinion: Changed me
+  tags: [sci-fi, psychological, philosophical, crime]
+  status: completed
+  format: TV
+  episodes: 22
+  started: "2024-01-19"
+  finished: "2024-02-27"
+  link: https://anilist.co/anime/13601
+
+- title: "Ragna Crimson"
+  opinion: Loved it
+  tags: [fantasy, action, dragons]
+  status: completed
+  format: TV
+  episodes: 24
+  started: "2023-10-19"
+  finished: "2024-03-31"
+  link: https://anilist.co/anime/146493
+
+- title: "Rascal Does Not Dream"
+  original: "Seishun Buta Yarou"
+  opinion: Loved it
+  tags: [supernatural, romance, psychological]
+  parts:
+    - name: "Bunny Girl Senpai"
+      original: "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101291
+    - name: "Dreaming Girl"
+      original: "Seishun Buta Yarou wa Yumemiru Shoujo no Yume wo Minai"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/104157
+    - name: "A Sister Venturing Out"
+      original: "Seishun Buta Yarou wa Odekake Sister no Yume wo Minai"
+      status: completed
+      format: Movie
+      started: "2024-01-19"
+      finished: "2024-03-18"
+      link: https://anilist.co/anime/154967
+    - name: "A Knapsack Kid"
+      original: "Seishun Buta Yarou wa Randoseru Girl no Yume wo Minai"
+      status: completed
+      format: Movie
+      started: "2024-01-19"
+      finished: "2024-03-18"
+      link: https://anilist.co/anime/161474
+
+- title: "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!"
+  original: "Mezametara Saikyou Soubi to Uchuusen-mochi datta node, Ikkodate Mezashite Youhei to shite Jiyuu ni Ikitai"
+  opinion: Enjoyed it
+  tags: [isekai, sci-fi, space]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2026-10-22"
+  finished: "2026-12-30"
+  link: https://anilist.co/anime/186541
+  check_date: true
+
+- title: "Reborn as a Vending Machine, I Now Wander the Dungeon"
+  original: "Jidou Hanbaiki ni Umarekawatta Ore wa Meikyuu wo Samayou"
+  opinion: Didn't like it
+  tags: [isekai, comedy, dungeons]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-07-09"
+  finished: "2023-08-13"
+  link: https://anilist.co/anime/153360
+
+- title: "Reign of the Seven Spellblades"
+  original: "Nanatsu no Maken ga Shihai Suru"
+  opinion: Didn't like it
+  tags: [fantasy, magic, mystery]
+  status: dropped
+  format: TV
+  episodes: 15
+  progress: 2
+  link: https://anilist.co/anime/142598
+
+- title: "Reincarnated as a Sword"
+  original: "Tensei Shitara Ken Deshita"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, adventure]
+  status: completed
+  format: ONA
+  episodes: 12
+  started: "2023-04-09"
+  finished: "2023-04-18"
+  link: https://anilist.co/anime/139587
+
+- title: "ReLIFE"
+  opinion: Enjoyed it
+  tags: [sci-fi, school, redemption]
+  parts:
+    - name: "Series"
+      status: completed
+      format: ONA
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21049
+    - name: "Final Arc"
+      original: "ReLIFE: Kanketsu-hen"
+      status: completed
+      format: OVA
+      episodes: 4
+      started: "2023-03-27"
+      finished: "2023-03-27"
+      link: https://anilist.co/anime/98635
+
+- title: "Re:Monster"
+  opinion: Enjoyed it
+  tags: [isekai, reincarnation, survival]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-04-08"
+  finished: "2024-07-01"
+  link: https://anilist.co/anime/169417
+
+- title: "Rent-a-Girlfriend"
+  original: "Kanojo, Okarishimasu"
+  opinion: Enjoyed it
+  tags: [romance, comedy, college]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2024-01-19"
+      link: https://anilist.co/anime/113813
+    - name: "S2"
+      original: "Kanojo, Okarishimasu 2nd Season"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/124410
+
+- title: "Re:Zero - Starting Life in Another World"
+  original: "Re:Zero kara Hajimeru Isekai Seikatsu"
+  opinion: Changed me
+  tags: [isekai, psychological, time loop]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21355
+    - name: "S2, part 1"
+      original: "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/108632
+    - name: "S2, part 2"
+      original: "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season Part 2"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/119661
+    - name: "S3"
+      original: "Re:Zero kara Hajimeru Isekai Seikatsu 3rd Season"
+      status: completed
+      format: TV
+      episodes: 16
+      started: "2024-10-06"
+      finished: "2025-05-08"
+      link: https://anilist.co/anime/163134
+    - name: "S4"
+      original: "Re:Zero kara Hajimeru Isekai Seikatsu 4th Season"
+      status: completed
+      format: TV
+      episodes: 19
+      started: "2026-05-14"
+      finished: "2026-09-30"
+      link: https://anilist.co/anime/189046
+    - name: "Memory Snow"
+      original: "Re:Zero kara Hajimeru Isekai Seikatsu OVA"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/100049
+
+- title: "Rich Girl Caretaker: I'm Secretly the Caregiver of the Most Popular Girl in This Rich Kid School"
+  original: "Saijo no Osewa: Takane no Hanadarake na Meimonkou de, Gakuin Ichi no Ojou-sama (Seikatsu Nouryoku Kaimu) wo Kagenagara Osewa suru Koto ni Narimashita"
+  tags: [romance, comedy, school]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 7
+  started: "2026-08-21"
+  link: https://anilist.co/anime/201514
+
+- title: "Ron Kamonohashi's Forbidden Deductions"
+  original: "Kamonohashi Ron no Kindan Suiri"
+  opinion: Enjoyed it
+  tags: [mystery, crime, comedy]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2024-01-02"
+      link: https://anilist.co/anime/158926
+    - name: "S2"
+      original: "Kamonohashi Ron no Kindan Suiri 2nd Season"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2024-10-12"
+      link: https://anilist.co/anime/172355
+
+- title: "Run with the Wind"
+  original: "Kaze ga Tsuyoku Fuiteiru"
+  opinion: Changed me
+  tags: [sports, running, friendship]
+  status: completed
+  format: TV
+  episodes: 23
+  started: "2026-07-18"
+  finished: "2026-07-20"
+  link: https://anilist.co/anime/101903
+
+- title: "Sakamoto Days"
+  original: "SAKAMOTO DAYS"
+  opinion: Enjoyed it
+  tags: [action, comedy, assassins]
+  status: completed
+  format: ONA
+  episodes: 11
+  finished: "2025-01-23"
+  link: https://anilist.co/anime/177709
+
+- title: "School Days (TV)"
+  opinion: Didn't like it
+  tags: [romance, psychological, tragedy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2025-01-01"
+  link: https://anilist.co/anime/2476
+
+- title: "Science Fell in Love, So I Tried to Prove It"
+  original: "Rikei ga Koi ni Ochita no de Shoumei shitemita."
+  opinion: Enjoyed it
+  tags: [romance, comedy, science]
+  status: completed
+  format: ONA
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/107067
+
+- title: "Scum's Wish"
+  original: "Kuzu no Honkai"
+  opinion: Enjoyed it
+  tags: [romance, psychological, drama]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/21701
+
+- title: "Sea of the Heart"
+  original: "Shinkai"
+  opinion: Enjoyed it
+  tags: [music]
+  status: completed
+  format: Music video
+  finished: "2025-04-13"
+  link: https://anilist.co/anime/126898
+
+- title: "Seirei Gensouki: Spirit Chronicles"
+  original: "Seirei Gensouki"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, reincarnation]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/126546
+    - name: "S2"
+      original: "Seirei Gensouki 2"
+      status: dropped
+      format: TV
+      episodes: 12
+      progress: 5
+      started: "2024-10-09"
+      link: https://anilist.co/anime/141182
+
+- title: "Serial Experiments Lain"
+  original: "serial experiments lain"
+  opinion: Enjoyed it
+  tags: [cyberpunk, psychological, philosophical, identity]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2026-06-18"
+  link: https://anilist.co/anime/339
+
+- title: "Shangri-La Frontier"
+  opinion: Loved it
+  tags: [gaming, adventure, action]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 25
+      started: "2023-10-24"
+      finished: "2024-03-31"
+      link: https://anilist.co/anime/151970
+    - name: "S2"
+      original: "Shangri-La Frontier 2nd Season"
+      status: completed
+      format: TV
+      episodes: 25
+      started: "2024-10-14"
+      finished: "2025-05-24"
+      link: https://anilist.co/anime/176508
+
+- title: "Shimoneta: A Boring World Where the Concept of Dirty Jokes Doesn't Exist"
+  original: "Shimoneta to Iu Gainen ga Sonzai Shinai Taikutsu na Sekai"
+  opinion: Loved it
+  tags: [comedy, dystopian, satire]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-26"
+  link: https://anilist.co/anime/20910
+
+- title: "Shinobi no Ittoki"
+  opinion: Enjoyed it
+  tags: [action, ninja, school]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/145604
+
+- title: "Sky Wizards Academy"
+  original: "Kuusen Madoushi Kouhosei no Kyoukan"
+  opinion: Didn't like it
+  tags: [fantasy, military, school]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/20774
+
+- title: "Solo Leveling"
+  original: "Ore dake Level Up na Ken"
+  opinion: Changed me
+  tags: [fantasy, action, dungeons]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-01-07"
+      finished: "2024-03-31"
+      link: https://anilist.co/anime/151807
+    - name: "S2"
+      original: "Ore dake Level Up na Ken: Season 2 - Arise from the Shadow"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2025-01-23"
+      finished: "2025-04-13"
+      link: https://anilist.co/anime/176496
+
+- title: "Sonny Boy"
+  opinion: Loved it
+  tags: [surreal, philosophical, mystery]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2026-11-01"
+  link: https://anilist.co/anime/132126
+
+- title: "Spy × Family"
+  original: "SPY×FAMILY"
+  opinion: Loved it
+  tags: [comedy, espionage, family]
+  parts:
+    - name: "S1, part 1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/140960
+    - name: "S1, part 2"
+      original: "SPY×FAMILY Part 2"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/142838
+    - name: "S2"
+      original: "SPY×FAMILY Season 2"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-10-12"
+      finished: "2023-12-25"
+      link: https://anilist.co/anime/158927
+
+- title: "Steins;Gate"
+  opinion: Changed me
+  tags: [sci-fi, thriller, time travel]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 24
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/9253
+    - name: "Missing Link"
+      original: "Steins;Gate: Kyoukaimenjou no Missing Link - Divide By Zero"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-07-11"
+      link: https://anilist.co/anime/21624
+    - name: "The Movie: Load Region of Déjà Vu"
+      original: "Steins;Gate: Fuka Ryouiki no Déjà vu"
+      status: completed
+      format: Movie
+      finished: "2023-07-11"
+      link: https://anilist.co/anime/11577
+
+- title: "Steins;Gate 0"
+  opinion: Changed me
+  tags: [sci-fi, thriller, time travel]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 23
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21127
+    - name: "Valentine's special"
+      original: "Steins;Gate 0: Kesshou Takei no Valentine - Bittersweet Day"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-07-11"
+      link: https://anilist.co/anime/104174
+
+- title: "Studio Apartment, Good Lighting, Angel Included"
+  original: "One Room, Hi Atari Futsuu, Tenshi Tsuki."
+  opinion: Didn't like it
+  tags: [romance, comedy, supernatural]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 7
+  started: "2024-04-14"
+  link: https://anilist.co/anime/169927
+
+- title: "Summer Ghost"
+  opinion: Enjoyed it
+  tags: [supernatural, drama, grief]
+  status: completed
+  format: Movie
+  started: "2026-09-15"
+  finished: "2026-09-15"
+  link: https://anilist.co/anime/130050
+
+- title: "Summer Time Rendering"
+  original: "Summer Time Render"
+  opinion: Loved it
+  tags: [mystery, thriller, time loop]
+  status: completed
+  format: TV
+  episodes: 25
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/129201
+
+- title: "Summoned to Another World for a Second Time"
+  original: "Isekai Shoukan wa Nidome desu"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-04-09"
+  link: https://anilist.co/anime/140754
+
+- title: "Suzume"
+  original: "Suzume no Tojimari"
+  opinion: Enjoyed it
+  tags: [fantasy, adventure, grief]
+  status: completed
+  format: Movie
+  started: "2023-07-11"
+  finished: "2023-07-18"
+  link: https://anilist.co/anime/142770
+
+- title: "Sword Art Online"
+  opinion: Changed me
+  tags: [gaming, adventure, romance]
+  parts:
+    - name: "Original series"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/11757
+    - name: "Alicization"
+      original: "Sword Art Online: Alicization"
+      status: completed
+      format: TV
+      episodes: 24
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/100182
+    - name: "War of Underworld, part 1"
+      original: "Sword Art Online: Alicization - War of Underworld"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/108759
+    - name: "War of Underworld, part 2"
+      original: "Sword Art Online: Alicization - War of Underworld Part 2"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/114308
+    - name: "Ordinal Scale"
+      original: "Sword Art Online: Ordinal Scale"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/21403
+
+- title: "Sword Art Online Progressive"
+  original: "Sword Art Online: Progressive"
+  opinion: Enjoyed it
+  tags: [gaming, fantasy, survival]
+  parts:
+    - name: "Aria of a Starless Night"
+      original: "Sword Art Online: Progressive - Hoshinaki Yoru no Aria"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/124140
+    - name: "Scherzo of Deep Night"
+      original: "Sword Art Online: Progressive - Kuraki Yuuyami no Scherzo"
+      status: completed
+      format: Movie
+      started: "2025-07-30"
+      finished: "2025-07-30"
+      link: https://anilist.co/anime/140999
+
+- title: "Sword Oratoria: Is It Wrong to Try to Pick Up Girls in a Dungeon? On the Side"
+  original: "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria"
+  opinion: Enjoyed it
+  tags: [fantasy, adventure, dungeons]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/21676
+
+- title: "Takopi's Original Sin"
+  original: "Takopii no Genzai"
+  opinion: Enjoyed it
+  tags: [sci-fi, psychological, bullying]
+  status: completed
+  format: ONA
+  episodes: 6
+  started: "2026-11-07"
+  finished: "2026-11-08"
+  link: https://anilist.co/anime/185407
+
+- title: "Tanaka-kun Is Always Listless"
+  original: "Tanaka-kun wa Itsumo Kedaruge"
+  opinion: Enjoyed it
+  tags: [comedy, school, slice of life]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-12-15"
+  finished: "2023-12-20"
+  link: https://anilist.co/anime/21495
+
+- title: "Terror in Resonance"
+  original: "Zankyou no Terror"
+  opinion: Enjoyed it
+  tags: [thriller, psychological, crime]
+  status: completed
+  format: TV
+  episodes: 11
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/20661
+
+- title: "That Time I Got Reincarnated as a Slime"
+  original: "Tensei Shitara Slime Datta Ken"
+  opinion: Loved it
+  tags: [isekai, fantasy, reincarnation]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 24
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101280
+    - name: "S2, part 1"
+      original: "Tensei Shitara Slime Datta Ken 2nd Season"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/108511
+    - name: "S2, part 2"
+      original: "Tensei Shitara Slime Datta Ken 2nd Season Part 2"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/116742
+    - name: "S3"
+      original: "Tensei Shitara Slime Datta Ken 3rd Season"
+      status: completed
+      format: TV
+      episodes: 24
+      started: "2024-04-08"
+      finished: "2024-10-16"
+      link: https://anilist.co/anime/156822
+    - name: "Bonus episodes"
+      original: "Tensei Shitara Slime Datta Ken OVA"
+      status: completed
+      format: OVA
+      episodes: 5
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/106509
+    - name: "Scarlet Bond"
+      original: "Tensei Shitara Slime Datta Ken: Guren no Kizuna-hen"
+      status: completed
+      format: Movie
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/139498
+    - name: "S4, parts 1-2"
+      original: "Tensei Shitara Slime Datta Ken 4th Season Part 1 & 2"
+      status: paused
+      format: TV
+      episodes: 24
+      progress: 12
+      started: "2026-06-27"
+      link: https://anilist.co/anime/182205
+
+- title: "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You"
+  original: "Kimi no Koto ga Dai Dai Dai Dai Daisuki na 100-nin no Kanojo"
+  opinion: Loved it
+  tags: [romance, comedy, harem]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-10-12"
+  finished: "2024-01-02"
+  link: https://anilist.co/anime/162694
+
+- title: "The Angel Next Door Spoils Me Rotten"
+  original: "Otonari no Tenshi-sama ni Itsunomanika Dame Ningen ni Sareteita Ken"
+  opinion: Enjoyed it
+  tags: [romance, school, slice of life]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-27"
+  link: https://anilist.co/anime/143338
+
+- title: "The Apothecary Diaries"
+  original: "Kusuriya no Hitorigoto"
+  opinion: Loved it
+  tags: [mystery, historical, medicine]
+  status: completed
+  format: TV
+  episodes: 24
+  started: "2023-10-24"
+  finished: "2024-03-25"
+  link: https://anilist.co/anime/161645
+
+- title: "The Aristocrat's Otherworldly Adventure: Serving Gods Who Go Too Far"
+  original: "Tensei Kizoku no Isekai Boukenroku: Jichou wo Shiranai Kamigami no Shito"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, reincarnation]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-04-09"
+  link: https://anilist.co/anime/153332
+
+- title: "The Banished Former Hero Lives as He Pleases"
+  original: "Dekisokonai to Yobareta Moto Eiyuu wa, Jikka kara Tsuihou Sareta node Suki Katte ni Ikiru Koto ni Shita"
+  opinion: Didn't like it
+  tags: [fantasy, adventure, reincarnation]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 5
+  started: "2024-04-08"
+  link: https://anilist.co/anime/166372
+
+- title: "The Dawn of the Witch"
+  original: "Mahoutsukai Reimeiki"
+  opinion: Didn't like it
+  tags: [fantasy, magic, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-10-26"
+  finished: "2023-12-03"
+  link: https://anilist.co/anime/133175
+
+- title: "The Demon Sword Master of Excalibur Academy"
+  original: "Seiken Gakuin no Maken Tsukai"
+  opinion: Didn't like it
+  tags: [fantasy, magic, reincarnation]
+  status: dropped
+  format: ONA
+  episodes: 12
+  progress: 5
+  link: https://anilist.co/anime/140501
+
+- title: "The Detective Is Already Dead"
+  original: "Tantei wa Mou, Shindeiru."
+  opinion: Didn't like it
+  tags: [mystery, romance, supernatural]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-01-19"
+  finished: "2024-03-17"
+  link: https://anilist.co/anime/128712
+
+- title: "The Devil Is a Part-Timer!"
+  original: "Hataraku Maou-sama!"
+  opinion: Enjoyed it
+  tags: [reverse isekai, comedy, workplace]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/15809
+    - name: "S2"
+      original: "Hataraku Maou-sama!!"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/130592
+
+- title: "The Disastrous Life of Saiki K."
+  original: "Saiki Kusuo no Ψ-nan"
+  opinion: Changed me
+  tags: [supernatural, comedy, school]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV short
+      episodes: 120
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/21804
+    - name: "S2"
+      original: "Saiki Kusuo no Ψ-nan 2"
+      status: completed
+      format: TV
+      episodes: 24
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/98034
+    - name: "Finale"
+      original: "Saiki Kusuo no Ψ-nan: Kanketsu-hen"
+      status: completed
+      format: Special
+      episodes: 1
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/104580
+    - name: "Reawakened"
+      original: "Saiki Kusuo no Ψ-nan: Ψ-shidou-hen"
+      status: completed
+      format: ONA
+      episodes: 6
+      finished: "2023-06-22"
+      link: https://anilist.co/anime/112625
+
+- title: "The Dreaming Boy Is a Realist"
+  original: "Yumemiru Danshi wa Genjitsushugisha"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-07-11"
+  finished: "2023-08-13"
+  link: https://anilist.co/anime/157397
+
+- title: "The Dungeon of Black Company"
+  original: "Meikyuu Black Company"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, workplace]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-19"
+  link: https://anilist.co/anime/120608
+
+- title: "The Eminence in Shadow"
+  original: "Kage no Jitsuryokusha ni Naritakute!"
+  opinion: Loved it
+  tags: [isekai, comedy, action]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 20
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/130298
+    - name: "S2"
+      original: "Kage no Jitsuryokusha ni Naritakute! 2nd season"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-10-06"
+      finished: "2023-12-22"
+      link: https://anilist.co/anime/161964
+
+- title: "The Fable"
+  opinion: Loved it
+  tags: [crime, comedy, assassins]
+  status: completed
+  format: TV
+  episodes: 25
+  finished: "2024-07-07"
+  link: https://anilist.co/anime/166910
+
+- title: "The Faraway Paladin"
+  original: "Saihate no Paladin"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, adventure]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/132473
+    - name: "S2"
+      original: "Saihate no Paladin: Tetsusabi no Yama no Ou"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-10-12"
+      finished: "2023-12-25"
+      link: https://anilist.co/anime/143085
+
+- title: "The Foolish Angel Dances with the Devil"
+  original: "Oroka na Tenshi wa Akuma to Odoru"
+  opinion: Enjoyed it
+  tags: [romance, comedy, supernatural]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-10"
+  link: https://anilist.co/anime/164244
+
+- title: "The Fragrant Flower Blooms with Dignity"
+  original: "Kaoru Hana wa Rin to Saku"
+  opinion: Changed me
+  tags: [romance, school, drama]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2025-07-30"
+  finished: "2025-07-06"
+  link: https://anilist.co/anime/181444
+  check_date: true
+
+- title: "The Fruit of Evolution: Before I Knew It, My Life Had It Made"
+  original: "Shinka no Mi: Shiranai Uchi ni Kachigumi Jinsei"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, fantasy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-19"
+  link: https://anilist.co/anime/129068
+
+- title: "The Future Diary"
+  original: "Mirai Nikki"
+  opinion: Enjoyed it
+  tags: [psychological, thriller, survival]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 26
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/10620
+    - name: "Redial"
+      original: "Mirai Nikki: Redial"
+      status: completed
+      format: OVA
+      episodes: 1
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/16762
+
+- title: "The Garden of Words"
+  original: "Kotonoha no Niwa"
+  opinion: Loved it
+  tags: [romance, drama, loneliness]
+  status: completed
+  format: Movie
+  started: "2026-08-06"
+  finished: "2026-08-06"
+  link: https://anilist.co/anime/16782
+
+- title: "The Girl I Like Forgot Her Glasses"
+  original: "Suki na Ko ga Megane wo Wasureta"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2023-07-09"
+  finished: "2023-08-13"
+  link: https://anilist.co/anime/160188
+
+- title: "The God of High School"
+  original: "THE GOD OF HIGH SCHOOL"
+  opinion: Enjoyed it
+  tags: [action, martial arts, supernatural]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-06-22"
+  link: https://anilist.co/anime/116006
+
+- title: "The Great Cleric"
+  original: "Seija Musou: Salaryman, Isekai de Ikinokoru Tame ni Ayumu Michi"
+  opinion: Enjoyed it
+  tags: [isekai, healing, fantasy]
+  status: completed
+  format: ONA
+  episodes: 12
+  started: "2023-07-11"
+  finished: "2023-08-13"
+  link: https://anilist.co/anime/155418
+
+- title: "The Greatest Demon Lord Is Reborn as a Typical Nobody"
+  original: "Shijou Saikyou no Daimaou, Murabito A ni Tensei suru"
+  opinion: Didn't like it
+  tags: [fantasy, reincarnation, school]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/130586
+
+- title: "The Healer Who Was Banished from His Party, Is, in Fact, the Strongest"
+  original: "Party kara Tsuihou sareta Sono Chiyushi, Jitsu wa Saikyou ni Tsuki"
+  opinion: Didn't like it
+  tags: [fantasy, adventure, healing]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-10-08"
+  link: https://anilist.co/anime/174043
+
+- title: "The Hidden Dungeon Only I Can Enter"
+  original: "Ore dake Haireru Kakushi Dungeon"
+  opinion: Didn't like it
+  tags: [fantasy, comedy, harem]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/118375
+
+- title: "The Iceblade Sorcerer Shall Rule the World"
+  original: "Hyouken no Majutsushi ga Sekai wo Suberu"
+  opinion: Enjoyed it
+  tags: [fantasy, magic, school]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-19"
+  link: https://anilist.co/anime/148116
+
+- title: "The Irregular at Magic High School"
+  original: "Mahouka Koukou no Rettousei"
+  opinion: Enjoyed it
+  tags: [sci-fi, magic, school]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 26
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20458
+    - name: "S2"
+      original: "Mahouka Koukou no Rettousei: Raihousha-hen"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/112300
+    - name: "S3"
+      original: "Mahouka Koukou no Rettousei 3rd Season"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2024-04-08"
+      finished: "2024-08-20"
+      link: https://anilist.co/anime/143271
+
+- title: "The Kingdoms of Ruin"
+  original: "Hametsu no Oukoku"
+  opinion: Enjoyed it
+  tags: [fantasy, revenge, tragedy]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-10-13"
+  finished: "2023-12-26"
+  link: https://anilist.co/anime/160900
+
+- title: "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life"
+  original: "Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka Suru.: Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?"
+  opinion: Enjoyed it
+  tags: [fantasy, comedy, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2026-10-14"
+  finished: "2026-12-16"
+  link: https://anilist.co/anime/207329
+
+- title: "The Legendary Hero Is Dead!"
+  original: "Yuusha ga Shinda!"
+  opinion: Didn't like it
+  tags: [fantasy, comedy, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-04-09"
+  finished: "2023-07-09"
+  link: https://anilist.co/anime/148109
+
+- title: "The Maid I Hired Recently Is Mysterious"
+  original: "Saikin Yatotta Maid ga Ayashii"
+  opinion: Didn't like it
+  tags: [comedy, mystery, slice of life]
+  status: completed
+  format: TV
+  episodes: 11
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/149326
+
+- title: "The Master of Ragnarok & Blesser of Einherjar"
+  original: "Hyakuren no Haou to Seiyaku no Valkyria"
+  opinion: Didn't like it
+  tags: [isekai, military, strategy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/101289
+
+- title: "The Misfit of Demon King Academy"
+  original: "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou"
+  opinion: Enjoyed it
+  tags: [fantasy, magic, reincarnation]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/112301
+    - name: "S2, part 1"
+      original: "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou II"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-09-23"
+      link: https://anilist.co/anime/130588
+    - name: "S2, part 2"
+      original: "Maou Gakuin no Futekigousha: Shijou Saikyou no Maou no Shiso, Tensei shite Shison-tachi no Gakkou e Kayou II Part 2"
+      status: dropped
+      format: TV
+      episodes: 12
+      progress: 9
+      started: "2024-04-20"
+      link: https://anilist.co/anime/130590
+
+- title: "The Most Notorious \"Talker\" Runs the World's Greatest Clan"
+  original: "Saikyou no Shien-shoku [Wajutsushi] Dearu Ore wa Sekai Saikyou Clan wo Shitagaeru"
+  opinion: Enjoyed it
+  tags: [fantasy, strategy, adventure]
+  status: completed
+  format: ONA
+  episodes: 12
+  started: "2024-10-14"
+  finished: "2025-01-23"
+  link: https://anilist.co/anime/177104
+
+- title: "The New Gate"
+  original: "THE NEW GATE"
+  opinion: Enjoyed it
+  tags: [isekai, gaming, fantasy]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-07-12"
+  link: https://anilist.co/anime/170890
+
+- title: "The Ossan Newbie Adventurer, Trained to Death by the Most Powerful Party, Became Invincible"
+  original: "Shinmai Ossan Bouken-sha, Saikyou Party ni Shinu Hodo Kitaerarete Muteki ni Naru."
+  opinion: Enjoyed it
+  tags: [fantasy, action, comedy]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-13"
+  finished: "2024-09-28"
+  link: https://anilist.co/anime/163292
+
+- title: "The Pet Girl of Sakurasou"
+  original: "Sakurasou no Pet na Kanojo"
+  opinion: Enjoyed it
+  tags: [romance, school, art]
+  status: completed
+  format: TV
+  episodes: 24
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/13759
+
+- title: "The Promised Neverland"
+  original: "Yakusoku no Neverland"
+  opinion: Enjoyed it
+  tags: [thriller, mystery, survival]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/101759
+    - name: "S2"
+      original: "Yakusoku no Neverland 2"
+      status: completed
+      format: TV
+      episodes: 11
+      finished: "2024-01-19"
+      link: https://anilist.co/anime/108725
+
+- title: "The Quintessential Quintuplets"
+  original: "Go-toubun no Hanayome"
+  opinion: Changed me
+  tags: [romance, comedy, harem]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2023-10-26"
+      finished: "2024-03-25"
+      link: https://anilist.co/anime/103572
+    - name: "S2"
+      original: "Go-toubun no Hanayome ∬"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-03-25"
+      finished: "2024-03-25"
+      link: https://anilist.co/anime/109261
+    - name: "Specials"
+      original: "Go-toubun no Hanayome∽"
+      status: completed
+      format: Special
+      episodes: 2
+      finished: "2024-03-25"
+      link: https://anilist.co/anime/163327
+    - name: "The Movie"
+      original: "Go-toubun no Hanayome Movie"
+      status: completed
+      format: Movie
+      started: "2024-03-25"
+      finished: "2024-03-26"
+      link: https://anilist.co/anime/131520
+
+- title: "The Reincarnation of the Strongest Exorcist in Another World"
+  original: "Saikyou Onmyouji no Isekai Tenseiki"
+  opinion: Enjoyed it
+  tags: [isekai, magic, reincarnation]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2023-03-27"
+  finished: "2023-03-27"
+  link: https://anilist.co/anime/144553
+
+- title: "The Rising of the Shield Hero"
+  original: "Tate no Yuusha no Nariagari"
+  opinion: Loved it
+  tags: [isekai, fantasy, betrayal]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 25
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/99263
+    - name: "S2"
+      original: "Tate no Yuusha no Nariagari Season 2"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/111321
+    - name: "S3"
+      original: "Tate no Yuusha no Nariagari Season 3"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-11-29"
+      link: https://anilist.co/anime/111322
+
+- title: "The Slime Diaries: That Time I Got Reincarnated as a Slime"
+  original: "Tensei Shitara Slime Datta Ken: Tensura Nikki"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, slice of life]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/116741
+
+- title: "The Strongest Magician in the Demon Lord's Army Was a Human"
+  original: "Maou Gun Saikyou no Majutsushi wa Ningen datta"
+  opinion: Enjoyed it
+  tags: [fantasy, military, strategy]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-07-13"
+  finished: "2024-09-24"
+  link: https://anilist.co/anime/173584
+
+- title: "The Strongest Sage with the Weakest Crest"
+  original: "Shikkakumon no Saikyou Kenja"
+  opinion: Didn't like it
+  tags: [fantasy, magic, reincarnation]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/129191
+
+- title: "The Tatami Galaxy"
+  original: "Yojouhan Shinwa Taikei"
+  opinion: Changed me
+  tags: [surreal, comedy, philosophical, time loop]
+  status: completed
+  format: TV
+  episodes: 11
+  started: "2023-10-26"
+  finished: "2023-11-26"
+  link: https://anilist.co/anime/7785
+
+- title: "The Testament of Sister New Devil"
+  original: "Shinmai Maou no Testament"
+  opinion: Enjoyed it
+  tags: [supernatural, action, harem]
+  parts:
+    - name: "Burst"
+      original: "Shinmai Maou no Testament: BURST"
+      status: completed
+      format: TV
+      episodes: 10
+      started: "2023-07-26"
+      finished: "2023-08-13"
+      link: https://anilist.co/anime/21110
+    - name: "Departures"
+      original: "Shinmai Maou no Testament: DEPARTURES"
+      status: completed
+      format: OVA
+      episodes: 1
+      started: "2023-07-26"
+      finished: "2023-08-13"
+      link: https://anilist.co/anime/100451
+    - name: "Tojo Basara's Hard, Sweet Daily Life"
+      original: "Shinmai Maou no Testament: Toujou Basara no Hard Sweet na Nichijou"
+      status: completed
+      format: OVA
+      episodes: 1
+      started: "2023-07-26"
+      finished: "2023-08-13"
+      link: https://anilist.co/anime/21247
+
+- title: "The Unwanted Undead Adventurer"
+  original: "Nozomanu Fushi no Boukensha"
+  opinion: Loved it
+  tags: [fantasy, adventure, undead]
+  status: completed
+  format: ONA
+  episodes: 12
+  started: "2024-01-10"
+  finished: "2024-03-23"
+  link: https://anilist.co/anime/147642
+
+- title: "The Warrior Princess and the Barbaric King"
+  original: "Hime Kishi wa Barbaroi no Yome"
+  tags: [fantasy, romance]
+  status: dropped
+  format: TV
+  episodes: 12
+  progress: 5
+  started: "2026-05-15"
+  link: https://anilist.co/anime/182483
+
+- title: "The Water Magician"
+  original: "Mizu Zokusei no Mahou Tsukai"
+  opinion: Enjoyed it
+  tags: [isekai, magic, adventure]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2026-08-14"
+  finished: "2026-08-14"
+  link: https://anilist.co/anime/186052
+
+- title: "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat"
+  original: "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru"
+  opinion: Enjoyed it
+  tags: [isekai, assassins, reincarnation]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-01-19"
+  link: https://anilist.co/anime/129898
+
+- title: "The Wrong Way to Use Healing Magic"
+  original: "Chiyu Mahou no Machigatta Tsukaikata"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, fantasy]
+  status: completed
+  format: TV
+  episodes: 13
+  started: "2024-01-10"
+  finished: "2024-03-31"
+  link: https://anilist.co/anime/137908
+
+- title: "To Your Eternity"
+  original: "Fumetsu no Anata e"
+  opinion: Loved it
+  tags: [fantasy, philosophical, grief]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 20
+      started: "2026-04-18"
+      finished: "2026-04-19"
+      link: https://anilist.co/anime/114535
+    - name: "S2"
+      original: "Fumetsu no Anata e Season 2"
+      status: completed
+      format: TV
+      episodes: 20
+      started: "2026-04-19"
+      finished: "2026-04-22"
+      link: https://anilist.co/anime/138565
+
+- title: "Tokyo Ghoul"
+  opinion: Loved it
+  tags: [horror, psychological, supernatural]
+  parts:
+    - name: "Original series"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20605
+    - name: "√A"
+      original: "Tokyo Ghoul √A"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/20850
+    - name: ":re, part 1"
+      original: "Tokyo Ghoul:re"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/100240
+    - name: ":re, part 2"
+      original: "Tokyo Ghoul:re 2"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/102351
+
+- title: "Tokyo Godfathers"
+  tags: [comedy, drama, family]
+  status: planned
+  format: Movie
+  link: https://anilist.co/anime/759
+
+- title: "Tokyo Revengers"
+  opinion: Loved it
+  tags: [time travel, delinquents, drama]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 24
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/120120
+    - name: "Christmas Showdown"
+      original: "Tokyo Revengers: Seiya Kessen-hen"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-07-01"
+      link: https://anilist.co/anime/142853
+    - name: "Tenjiku Arc"
+      original: "Tokyo Revengers: Tenjiku-hen"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-10-22"
+      link: https://anilist.co/anime/163329
+
+- title: "Tomb Raider King"
+  original: "Dogul Wang"
+  opinion: Enjoyed it
+  tags: [fantasy, adventure, time travel]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2026-08-21"
+  finished: "2026-09-23"
+  link: https://anilist.co/anime/184356
+
+- title: "Tomo-chan Is a Girl!"
+  original: "Tomo-chan wa Onnanoko!"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-07-01"
+  link: https://anilist.co/anime/151806
+
+- title: "Tomodachi Game"
+  opinion: Enjoyed it
+  tags: [psychological, thriller, betrayal]
+  status: completed
+  format: ONA
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/141014
+
+- title: "Toradora!"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV
+  episodes: 25
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/4224
+
+- title: "Tower of God"
+  original: "Kami no Tou: Tower of God"
+  opinion: Enjoyed it
+  tags: [fantasy, mystery, survival]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/115230
+    - name: "S2"
+      original: "Kami no Tou: Tower of God 2nd Season"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2024-07-13"
+      finished: "2024-10-02"
+      link: https://anilist.co/anime/153406
+
+- title: "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs"
+  original: "Otomege Sekai wa Mob ni Kibishii Sekai desu"
+  opinion: Enjoyed it
+  tags: [isekai, comedy, gaming]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/142074
+    - name: "S2"
+      original: "Otomege Sekai wa Mob ni Kibishii Sekai desu 2"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2026-08-21"
+      finished: "2026-09-23"
+      link: https://anilist.co/anime/159309
+
+- title: "Tsukimichi: Moonlit Fantasy"
+  original: "Tsuki ga Michibiku Isekai Douchuu"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, comedy]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/125206
+    - name: "S2"
+      original: "Tsuki ga Michibiku Isekai Douchuu 2nd Season"
+      status: completed
+      format: TV
+      episodes: 25
+      started: "2024-01-10"
+      finished: "2024-07-07"
+      link: https://anilist.co/anime/139518
+
+- title: "Tsuredure Children"
+  original: "Tsurezure Children"
+  opinion: Enjoyed it
+  tags: [romance, comedy, school]
+  status: completed
+  format: TV short
+  episodes: 12
+  finished: "2023-09-24"
+  link: https://anilist.co/anime/98291
+
+- title: "Uncle from Another World"
+  original: "Isekai Oji-san"
+  opinion: Changed me
+  tags: [reverse isekai, comedy, gaming]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/135806
+
+- title: "Undead Murder Farce"
+  original: "Undead Girl Murder Farce"
+  opinion: Enjoyed it
+  tags: [supernatural, mystery, historical]
+  status: completed
+  format: TV
+  episodes: 13
+  finished: "2023-07-09"
+  link: https://anilist.co/anime/162983
+
+- title: "Undead Unluck"
+  opinion: Loved it
+  tags: [supernatural, action, comedy]
+  status: completed
+  format: TV
+  episodes: 24
+  finished: "2024-03-25"
+  link: https://anilist.co/anime/154116
+
+- title: "Under Ninja"
+  opinion: Enjoyed it
+  tags: [action, ninja, comedy]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-10-12"
+  finished: "2023-11-29"
+  link: https://anilist.co/anime/138788
+
+- title: "Uzumaki"
+  opinion: Enjoyed it
+  tags: [horror, supernatural, psychological]
+  status: completed
+  format: TV
+  episodes: 4
+  started: "2024-10-06"
+  finished: "2024-10-31"
+  link: https://anilist.co/anime/111314
+
+- title: "Vinland Saga"
+  original: "VINLAND SAGA"
+  opinion: Changed me
+  tags: [historical, war, philosophical, revenge]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 24
+      finished: "2024-04-04"
+      link: https://anilist.co/anime/101348
+    - name: "S2"
+      original: "VINLAND SAGA SEASON 2"
+      status: completed
+      format: TV
+      episodes: 24
+      started: "2023-03-28"
+      finished: "2023-03-28"
+      link: https://anilist.co/anime/136430
+
+- title: "Violet Evergarden"
+  opinion: Changed me
+  tags: [drama, healing, grief]
+  parts:
+    - name: "Series"
+      status: completed
+      format: TV
+      episodes: 13
+      finished: "2023-07-01"
+      link: https://anilist.co/anime/21827
+    - name: "The Movie"
+      original: "Violet Evergarden Movie"
+      status: completed
+      format: Movie
+      finished: "2023-07-01"
+      link: https://anilist.co/anime/103047
+
+- title: "Viral Hit"
+  original: "Kenka Dokugaku"
+  opinion: Enjoyed it
+  tags: [action, bullying, martial arts]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2024-07-02"
+  link: https://anilist.co/anime/174653
+
+- title: "Weathering with You"
+  original: "Tenki no Ko"
+  opinion: Enjoyed it
+  tags: [fantasy, romance, weather]
+  status: completed
+  format: Movie
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/106286
+
+- title: "Welcome to the N.H.K."
+  original: "NHK ni Youkoso!"
+  opinion: Enjoyed it
+  tags: [psychological, comedy, isolation]
+  status: completed
+  format: TV
+  episodes: 24
+  started: "2026-06-28"
+  finished: "2026-06-30"
+  link: https://anilist.co/anime/1210
+
+- title: "Wind Breaker"
+  original: "WIND BREAKER"
+  opinion: Enjoyed it
+  tags: [action, delinquents, friendship]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 13
+      started: "2024-04-08"
+      finished: "2024-07-30"
+      link: https://anilist.co/anime/163270
+    - name: "S2"
+      original: "WIND BREAKER Season 2"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2025-04-18"
+      finished: "2025-07-09"
+      link: https://anilist.co/anime/178680
+
+- title: "Wise Man's Grandchild"
+  original: "Kenja no Mago"
+  opinion: Didn't like it
+  tags: [isekai, magic, school]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/100112
+
+- title: "Wistoria: Wand and Sword"
+  original: "Tsue to Tsurugi no Wistoria"
+  opinion: Loved it
+  tags: [fantasy, magic, swordplay]
+  parts:
+    - name: "S1"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2024-07-13"
+      finished: "2024-10-02"
+      link: https://anilist.co/anime/174576
+    - name: "S2"
+      original: "Tsue to Tsurugi no Wistoria Season 2"
+      status: completed
+      format: TV
+      episodes: 12
+      started: "2026-05-14"
+      finished: "2026-07-20"
+      link: https://anilist.co/anime/182300
+
+- title: "Wotakoi: Love Is Hard for Otaku"
+  original: "Wotaku ni Koi wa Muzukashii"
+  opinion: Enjoyed it
+  tags: [romance, comedy, workplace]
+  status: completed
+  format: TV
+  episodes: 11
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/99578
+
+- title: "Yakuza Fiancé: Raise wa Tanin ga Ii"
+  original: "Raise wa Tanin ga Ii"
+  opinion: Enjoyed it
+  tags: [romance, crime, drama]
+  status: completed
+  format: TV
+  episodes: 12
+  finished: "2025-01-23"
+  link: https://anilist.co/anime/170468
+
+- title: "Yamada-kun and the Seven Witches"
+  original: "Yamada-kun to 7-nin no Majo"
+  opinion: Enjoyed it
+  tags: [supernatural, romance, school]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-12-03"
+  finished: "2023-12-05"
+  link: https://anilist.co/anime/20966
+
+- title: "You Are Ms. Servant"
+  original: "Kimi wa Meido-sama."
+  opinion: Enjoyed it
+  tags: [romance, comedy, assassins]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2024-10-09"
+  finished: "2025-01-23"
+  link: https://anilist.co/anime/172190
+
+- title: "Your Lie in April"
+  original: "Shigatsu wa Kimi no Uso"
+  opinion: Changed me
+  tags: [music, romance, drama, grief]
+  status: completed
+  format: TV
+  episodes: 22
+  finished: "2023-07-15"
+  link: https://anilist.co/anime/20665
+
+- title: "Your Name"
+  original: "Kimi no Na wa."
+  opinion: Loved it
+  tags: [romance, supernatural, time]
+  status: completed
+  format: Movie
+  finished: "2023-03-28"
+  link: https://anilist.co/anime/21519
+
+- title: "Zom 100: Bucket List of the Dead"
+  original: "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto"
+  opinion: Enjoyed it
+  tags: [comedy, zombies, survival]
+  status: completed
+  format: TV
+  episodes: 12
+  started: "2023-07-11"
+  finished: "2023-08-13"
+  link: https://anilist.co/anime/159831

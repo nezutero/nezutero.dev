@@ -1,0 +1,5 @@
+---
+title: "books"
+---
+
+{{< journal "books" >}}

@@ -1,0 +1,5 @@
+---
+title: "manga"
+---
+
+{{< journal "manga" >}}

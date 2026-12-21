@@ -1,0 +1,774 @@
+# Add a title and a status. Other fields are optional.
+# Status: reading, planned, completed, paused, dropped.
+# Progress is chapters read. Volumes read are recorded separately.
+# Keep a single opinion on the work, above any parts.
+
+- title: "A Girl on the Shore"
+  original: "Umibe no Onna-no-Ko"
+  author: "Inio Asano"
+  opinion: Changed me
+  tags: [drama, romance, coming of age, erotics]
+  format: Manga
+  progress: 20
+  volumes_read: 2
+  started: "2026-11-10"
+  finished: "2026-11-10"
+  status: completed
+  link: https://myanimelist.net/manga/17353/Umibe_no_Onnanoko
+
+- title: "Welcome Back, Alice"
+  original: "Okaeri Alice"
+  author: "Shuzo Oshimi"
+  opinion: Changed me
+  tags: [drama, romance, self-perception, erotics]
+  format: Manga
+  progress: 40
+  volumes_read: 7
+  started: "2026-11-11"
+  finished: "2026-11-11"
+  status: completed
+  link: https://myanimelist.net/manga/125717
+
+- title: "20th Century Boys"
+  original: "20 Seiki Shounen"
+  author: "Naoki Urasawa"
+  opinion: Loved it
+  tags: [mystery, conspiracy, thriller]
+  parts:
+    - name: "20th Century Boys"
+      status: completed
+      format: Manga
+      progress: 249
+      volumes_read: 22
+      started: "2025-11-28"
+      finished: "2026-01-15"
+      link: https://anilist.co/manga/30003
+    - name: "21st Century Boys"
+      original: "21 Seiki Shounen"
+      status: completed
+      format: Manga
+      progress: 16
+      volumes_read: 2
+      started: "2026-01-14"
+      finished: "2026-01-15"
+      link: https://anilist.co/manga/30743
+
+- title: "A Returner's Magic Should Be Special"
+  original: "Gwihwanjaui Mabeobeun Teukbyeolhaeya Hamnida"
+  author: "Usonan & Wookjakga"
+  opinion: Changed me
+  tags: [fantasy, magic, time travel]
+  status: completed
+  format: Manga
+  progress: 268
+  started: "2024-05-09"
+  finished: "2025-06-05"
+  link: https://anilist.co/manga/105393
+
+- title: "Ajin: Demi-Human"
+  original: "Ajin"
+  author: "Gamon Sakurai"
+  tags: [supernatural, action, thriller]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/79865
+
+- title: "Alice in Borderland"
+  original: "Imawa no Kuni no Alice"
+  author: "Haro Aso"
+  opinion: Changed me
+  tags: [survival, thriller, games]
+  parts:
+    - name: "Main series"
+      status: completed
+      format: Manga
+      progress: 87
+      volumes_read: 18
+      started: "2026-12-07"
+      finished: "2026-12-09"
+      link: https://anilist.co/manga/63031
+    - name: "Retry"
+      original: "Imawa no Kuni no Alice RETRY"
+      status: completed
+      format: Manga
+      progress: 13
+      volumes_read: 2
+      started: "2026-12-09"
+      finished: "2026-12-09"
+      link: https://anilist.co/manga/125177
+
+- title: "Bastard"
+  original: "Hurejasik"
+  author: "Carnby Kim & Youngchan Hwang"
+  opinion: Enjoyed it
+  tags: [psychological, thriller, family]
+  status: completed
+  format: Manga
+  progress: 94
+  volumes_read: 5
+  started: "2024-04-03"
+  finished: "2024-10-24"
+  link: https://anilist.co/manga/86964
+
+- title: "Before Dawn and the End of the World"
+  original: "Sekai no Owari to Yoake Mae"
+  author: "Inio Asano"
+  tags: [short stories, drama]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/45355
+
+- title: "Berserk"
+  author: "Kentaro Miura"
+  tags: [dark fantasy, action, horror]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/30002
+
+- title: "Blood on the Tracks"
+  original: "Chi no Wadachi"
+  author: "Shuzo Oshimi"
+  opinion: Changed me
+  tags: [psychological, family, horror]
+  status: completed
+  format: Manga
+  progress: 153
+  volumes_read: 17
+  started: "2026-11-24"
+  finished: "2026-11-26"
+  link: https://anilist.co/manga/98397
+
+- title: "Chainsaw Man"
+  author: "Tatsuki Fujimoto"
+  tags: [horror, action, demons]
+  status: planned
+  format: Manga
+  progress: 40
+  started: "2023-06-27"
+  link: https://anilist.co/manga/105778
+
+- title: "Cheolsu Saves the World"
+  original: "Cheol-Su-reul Guhasio"
+  author: "Suseon & Gajjagwahakja"
+  opinion: Loved it
+  tags: [sci-fi, time loop, space]
+  status: completed
+  format: Manga
+  progress: 69
+  finished: "2024-02-11"
+  link: https://anilist.co/manga/154474
+
+- title: "Chillin' in Another World with Level 2 Super Cheat Powers"
+  original: "Lv2 Kara Cheat datta Moto Yuusha Kouho no Mattari Isekai Life"
+  author: "Miya Kinojo & Akine Itomachi"
+  opinion: Didn't like it
+  tags: [isekai, fantasy, romance]
+  status: dropped
+  format: Manga
+  progress: 25
+  started: "2023-09-20"
+  link: https://anilist.co/manga/107120
+
+- title: "Dorohedoro"
+  author: "Q Hayashida"
+  tags: [dark fantasy, action, comedy]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/31133
+
+- title: "Fire Punch"
+  author: "Tatsuki Fujimoto"
+  opinion: Changed me
+  tags: [post-apocalyptic, revenge, identity]
+  status: completed
+  format: Manga
+  progress: 83
+  volumes_read: 8
+  started: "2025-06-09"
+  finished: "2025-06-25"
+  link: https://anilist.co/manga/87170
+
+- title: "Gantz"
+  original: "GANTZ"
+  author: "Hiroya Oku"
+  tags: [sci-fi, survival, horror]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/30564
+
+- title: "Girls' Last Tour"
+  original: "Shoujo Shuumatsu Ryokou"
+  author: "Tsukumizu"
+  tags: [post-apocalyptic, philosophy, friendship]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/85412
+
+- title: "Golden Kamuy"
+  author: "Satoru Noda"
+  tags: [historical, adventure, survival]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/86559
+
+- title: "Goodbye, Eri"
+  original: "Sayonara Eri"
+  author: "Tatsuki Fujimoto"
+  opinion: Loved it
+  tags: [film, grief, memory]
+  status: completed
+  format: One-shot
+  progress: 1
+  volumes_read: 1
+  started: "2024-07-05"
+  finished: "2025-04-24"
+  link: https://anilist.co/manga/146983
+
+- title: "Goodnight Punpun"
+  original: "Oyasumi Punpun"
+  author: "Inio Asano"
+  opinion: Changed me
+  tags: [psychological, family, coming of age]
+  status: completed
+  format: Manga
+  progress: 147
+  volumes_read: 13
+  started: "2026-10-14"
+  finished: "2026-10-17"
+  link: https://anilist.co/manga/34632
+
+- title: "Happiness"
+  author: "Shuzo Oshimi"
+  opinion: Changed me
+  tags: [vampires, horror, psychological]
+  status: completed
+  format: Manga
+  progress: 50
+  volumes_read: 10
+  started: "2026-11-24"
+  finished: "2026-11-24"
+  link: https://anilist.co/manga/86136
+
+- title: "Harem in the Labyrinth of Another World"
+  original: "Isekai Meikyuu de Harem wo"
+  author: "Shachi Sogano & Issei Hyoju"
+  opinion: Enjoyed it
+  tags: [isekai, fantasy, adventure]
+  status: completed
+  format: Manga
+  progress: 58
+  started: "2023-08-28"
+  finished: "2023-11-03"
+  link: https://anilist.co/manga/99462
+
+- title: "He Does a Body Good"
+  original: "Mome Joheun Namja"
+  author: "Lee Won-sik & Park Hyeong-jun"
+  opinion: Enjoyed it
+  tags: [romance, supernatural, comedy]
+  status: completed
+  format: Manga
+  progress: 75
+  started: "2023-09-03"
+  finished: "2023-09-04"
+  link: https://anilist.co/manga/86429
+
+- title: "Historie"
+  author: "Hitoshi Iwaaki"
+  tags: [historical, politics, war]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/32924
+
+- title: "Homunculus"
+  author: "Hideo Yamamoto"
+  opinion: Changed me
+  tags: [psychological, horror, identity]
+  status: completed
+  format: Manga
+  progress: 166
+  volumes_read: 15
+  started: "2026-12-03"
+  finished: "2026-12-06"
+  link: https://anilist.co/manga/30936
+
+- title: "I Was Reincarnated as the Scumbag from a Netorare Manga, but the Heroine Is Coming on to Me"
+  original: "Netorare Manga no Kuzu Otoko ni Tensei Shita Hazu ga Heroine ga Yotte Kuru Ken"
+  author: "Myon"
+  tags: [reincarnation, romance, comedy]
+  status: dropped
+  format: Manga
+  progress: 8
+  started: "2023-09-09"
+  link: https://anilist.co/manga/163733
+
+- title: "Inside Mari"
+  original: "Boku wa Mari no Naka"
+  author: "Shuzo Oshimi"
+  opinion: Loved it
+  tags: [psychological, identity, mystery]
+  status: completed
+  format: Manga
+  progress: 80
+  volumes_read: 9
+  started: "2026-11-13"
+  finished: "2026-11-14"
+  link: https://anilist.co/manga/66267
+
+- title: "Jujutsu Kaisen"
+  author: "Gege Akutami"
+  tags: [supernatural, action, school]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/101517
+
+- title: "Kagurabachi"
+  author: "Takeru Hokazono"
+  tags: [action, swords, revenge]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/169355
+
+- title: "March Comes in Like a Lion"
+  original: "3-gatsu no Lion"
+  author: "Chica Umino"
+  tags: [shogi, family, drama]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/31224
+
+- title: "Masturbation Master Kurosawa"
+  original: "Onanie Master Kurosawa"
+  author: "Katsura Ise & Takuma Yokota"
+  opinion: Changed me
+  tags: [school, guilt, redemption]
+  status: completed
+  format: Manga
+  progress: 31
+  started: "2024-04-15"
+  finished: "2024-04-24"
+  link: https://anilist.co/manga/38967
+
+- title: "Medical Return"
+  original: "Medical Hwansaeng"
+  author: "Yu-In & Kidari Studio"
+  opinion: Loved it
+  tags: [medicine, time travel, drama]
+  status: completed
+  format: Manga
+  progress: 150
+  started: "2024-04-03"
+  finished: "2024-08-02"
+  link: https://anilist.co/manga/112197
+
+- title: "Monster"
+  original: "MONSTER"
+  author: "Naoki Urasawa"
+  opinion: Changed me
+  tags: [psychological, thriller, mystery]
+  status: completed
+  format: Manga
+  progress: 162
+  volumes_read: 18
+  started: "2025-10-15"
+  finished: "2025-11-03"
+  link: https://anilist.co/manga/30001
+
+- title: "Mushoku Tensei: Jobless Reincarnation"
+  original: "Mushoku Tensei: Isekai Ittara Honki Dasu"
+  author: "Rifujin na Magonote & Yuka Fujikawa"
+  opinion: Changed me
+  tags: [isekai, fantasy, adventure]
+  status: paused
+  format: Manga
+  progress: 100
+  started: "2023-08-04"
+  link: https://anilist.co/manga/85564
+
+- title: "My Dearest Self with Malice Aforethought"
+  original: "Shinai naru Boku e Satsui wo Komete"
+  author: "Hajime Inoryu & Shota Ito"
+  opinion: Changed me
+  tags: [psychological, crime, mystery]
+  status: completed
+  format: Manga
+  progress: 98
+  volumes_read: 11
+  started: "2026-11-30"
+  finished: "2026-12-02"
+  link: https://anilist.co/manga/106867
+
+- title: "Nana"
+  original: "NANA"
+  author: "Ai Yazawa"
+  tags: [music, romance, friendship]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/30028
+
+- title: "Omniscient Reader's Viewpoint"
+  original: "Jeonjijeok Dokja Sijeom"
+  author: "singNsong, UMI & Sleepy-C"
+  opinion: Enjoyed it
+  tags: [apocalypse, fantasy, survival]
+  status: completed
+  format: Manga
+  progress: 212
+  started: "2023-08-12"
+  finished: "2026-07-19"
+  link: https://anilist.co/manga/119257
+
+- title: "One-Punch Man"
+  original: "One Punch-Man"
+  author: "ONE & Yusuke Murata"
+  tags: [superheroes, action, comedy]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/74347
+
+- title: "[Oshi no Ko]"
+  author: "Aka Akasaka & Mengo Yokoyari"
+  opinion: Enjoyed it
+  tags: [showbiz, mystery, drama]
+  status: completed
+  format: Manga
+  progress: 168
+  volumes_read: 16
+  started: "2023-08-10"
+  finished: "2025-06-09"
+  link: https://anilist.co/manga/117195
+
+- title: "Pick Me Up"
+  original: "Pick Me Up!"
+  author: "Hermod, nicesun & WASAK BASAK"
+  tags: [fantasy, games, survival]
+  status: dropped
+  format: Manga
+  progress: 26
+  started: "2024-08-03"
+  link: https://anilist.co/manga/159441
+
+- title: "Pluto"
+  original: "PLUTO"
+  author: "Naoki Urasawa & Osamu Tezuka"
+  tags: [sci-fi, mystery, robots]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/30745
+
+- title: "Real"
+  author: "Takehiko Inoue"
+  opinion: Loved it
+  tags: [basketball, disability, drama]
+  status: completed
+  format: Manga
+  progress: 101
+  started: "2025-08-08"
+  finished: "2025-08-19"
+  link: https://anilist.co/manga/30657
+
+- title: "Second Life Ranker"
+  original: "Dubeon Saneun Ranker"
+  author: "Sadoyeon & NongNong"
+  opinion: Enjoyed it
+  tags: [fantasy, revenge, action]
+  status: dropped
+  format: Manga
+  progress: 169
+  started: "2023-06-29"
+  finished: "2025-03-15"
+  link: https://anilist.co/manga/109957
+
+- title: "Slam Dunk"
+  original: "SLAM DUNK"
+  author: "Takehiko Inoue"
+  tags: [basketball, school, comedy]
+  status: planned
+  format: Manga
+  started: "2026-01-16"
+  link: https://anilist.co/manga/30051
+
+- title: "Solanin"
+  author: "Inio Asano"
+  opinion: Loved it
+  tags: [music, grief, adulthood]
+  status: completed
+  format: Manga
+  progress: 30
+  volumes_read: 2
+  started: "2026-11-02"
+  finished: "2026-11-14"
+  link: https://anilist.co/manga/33731
+
+- title: "Solo Leveling"
+  original: "Na Honjaman Level Up"
+  author: "Chugong & DUBU"
+  opinion: Enjoyed it
+  tags: [action, fantasy, dungeons]
+  status: completed
+  format: Manga
+  progress: 201
+  started: "2023-08-12"
+  finished: "2023-08-31"
+  link: https://anilist.co/manga/105398
+
+- title: "SSS-Class Revival Hunter"
+  original: "SSS-geup Jugeoya Saneun Hunter"
+  author: "Sinnoa, Neida & Bill K"
+  opinion: Enjoyed it
+  tags: [fantasy, time travel, action]
+  status: completed
+  format: Manga
+  progress: 144
+  started: "2024-05-10"
+  finished: "2024-05-15"
+  check_date: true
+  link: https://anilist.co/manga/128067
+
+- title: "Sunggi's Study Group"
+  original: "Na Seung-Gi-ui Study"
+  author: "Edge Edge & Husky Guy"
+  opinion: Enjoyed it
+  tags: [romance, comedy]
+  status: completed
+  format: Manga
+  progress: 78
+  started: "2024-04-14"
+  finished: "2025-03-15"
+  link: https://anilist.co/manga/86497
+
+- title: "Sweet Home"
+  author: "Carnby Kim & Youngchan Hwang"
+  opinion: Enjoyed it
+  tags: [horror, survival, monsters]
+  status: completed
+  format: Manga
+  progress: 141
+  volumes_read: 12
+  started: "2024-09-25"
+  finished: "2024-10-17"
+  link: https://anilist.co/manga/100954
+
+- title: "Takopi's Original Sin"
+  original: "Takopii no Genzai"
+  author: "Taizan5"
+  opinion: Enjoyed it
+  tags: [sci-fi, bullying, psychological]
+  status: completed
+  format: Manga
+  progress: 16
+  volumes_read: 2
+  finished: "2026-11-10"
+  link: https://anilist.co/manga/142568
+
+- title: "The Climber"
+  original: "Kokou no Hito"
+  author: "Shin-ichi Sakamoto, Yoshio Nabeta & Hiroshi Takano"
+  tags: [climbing, solitude, psychological]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/37375
+
+- title: "The Fable"
+  author: "Katsuhisa Minami"
+  opinion: Loved it
+  tags: [crime, comedy, action]
+  status: reading
+  format: Manga
+  progress: 170
+  link: https://anilist.co/manga/94490
+
+- title: "The Flowers of Evil"
+  original: "Aku no Hana"
+  author: "Shuzo Oshimi"
+  opinion: Changed me
+  tags: [psychological, adolescence, alienation]
+  status: completed
+  format: Manga
+  progress: 58
+  volumes_read: 11
+  started: "2026-11-18"
+  finished: "2026-11-23"
+  link: https://anilist.co/manga/54705
+
+- title: "The Fragrant Flower Blooms with Dignity"
+  original: "Kaoru Hana wa Rin to Saku"
+  author: "Saka Mikami"
+  tags: [romance, school, friendship]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/140475
+
+- title: "The Greatest Estate Developer"
+  original: "Yeokdaegeum Yeongji Seolgyesa"
+  author: "BK_Moon, Lee Hyun Min & Kim Hyunsoo"
+  opinion: Changed me
+  tags: [isekai, engineering, comedy]
+  status: completed
+  format: Manga
+  progress: 210
+  started: "2025-11-02"
+  finished: "2025-11-07"
+  link: https://anilist.co/manga/140407
+
+- title: "The Max Level Hero Strikes Back"
+  original: "Mallep Yeongungnim Kkeseo Gwihwan Hasinda!"
+  author: "Yudo"
+  opinion: Enjoyed it
+  tags: [fantasy, action, magic]
+  status: dropped
+  format: Manga
+  progress: 172
+  started: "2023-08-12"
+  finished: "2025-03-15"
+  link: https://anilist.co/manga/125636
+
+- title: "The Return of the 8th Class Mage"
+  original: "8 Class Mabeopsaui Hoegwi"
+  author: "Ryu Song & Tess"
+  opinion: Enjoyed it
+  tags: [magic, time travel, revenge]
+  status: completed
+  format: Manga
+  progress: 81
+  volumes_read: 5
+  started: "2024-07-14"
+  finished: "2024-08-28"
+  link: https://anilist.co/manga/136331
+
+- title: "The Swordmaster's Son"
+  original: "Geomsulmyeongga Mangnaeadeul"
+  author: "Hwangze Penguin"
+  tags: [fantasy, swords, reincarnation]
+  status: dropped
+  format: Manga
+  progress: 130
+  started: "2025-07-02"
+  finished: "2025-07-02"
+  link: https://anilist.co/manga/149332
+
+- title: "Three Days of Happiness"
+  original: "Jumyou wo Kaitotte Moratta. Ichinen ni Tsuki, Ichimanen de."
+  author: "Sugaru Miaki & Shouichi Taguchi"
+  opinion: Changed me
+  tags: [romance, mortality, philosophy]
+  parts:
+    - name: "Manga adaptation"
+      status: completed
+      format: Manga
+      progress: 18
+      started: "2024-04-11"
+      finished: "2024-04-14"
+      link: https://anilist.co/manga/97553
+    - name: "Original novel"
+      original: "Mikkakan no Koufuku"
+      status: completed
+      format: Novel
+      progress: 15
+      volumes_read: 1
+      started: "2025-07-26"
+      finished: "2025-07-26"
+      link: https://anilist.co/manga/98361
+
+- title: "To Your Eternity"
+  original: "Fumetsu no Anata e"
+  author: "Yoshitoki Oima"
+  tags: [fantasy, immortality, grief]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/97830
+
+- title: "Tokyo Revengers"
+  original: "Tokyo卍Revengers"
+  author: "Ken Wakui"
+  opinion: Changed me
+  tags: [time travel, gangs, action]
+  status: completed
+  format: Manga
+  progress: 279
+  volumes_read: 31
+  started: "2023-12-03"
+  finished: "2026-10-03"
+  link: https://anilist.co/manga/102988
+
+- title: "Vagabond"
+  author: "Takehiko Inoue"
+  opinion: Changed me
+  tags: [samurai, historical, philosophy]
+  parts:
+    - name: "Main series"
+      status: completed
+      format: Manga
+      progress: 327
+      started: "2025-04-14"
+      finished: "2025-07-26"
+      link: https://anilist.co/manga/30656
+    - name: "The Last Manga Exhibition"
+      original: "Vagabond: Saigo no Manga-ten"
+      status: completed
+      format: Manga
+      progress: 2
+      volumes_read: 2
+      started: "2025-10-23"
+      finished: "2025-10-23"
+      link: https://anilist.co/manga/135129
+
+- title: "Vinland Saga"
+  author: "Makoto Yukimura"
+  opinion: Changed me
+  tags: [historical, war, philosophy]
+  status: completed
+  format: Manga
+  progress: 220
+  volumes_read: 29
+  started: "2025-08-19"
+  finished: "2025-11-09"
+  link: https://anilist.co/manga/30642
+
+- title: "Viral Hit"
+  original: "Ssaumdokak"
+  author: "Taejun Pak & Kim Junghyun"
+  tags: [martial arts, bullying, social media]
+  status: dropped
+  format: Manga
+  progress: 45
+  started: "2025-05-18"
+  link: https://anilist.co/manga/121991
+
+- title: "We Did It"
+  original: "Bokutachi ga Yarimashita"
+  author: "Muneyuki Kaneshiro & Hikaru Araki"
+  opinion: Loved it
+  tags: [crime, guilt, psychological]
+  status: completed
+  format: Manga
+  progress: 87
+  volumes_read: 9
+  started: "2026-12-02"
+  finished: "2026-12-03"
+  link: https://anilist.co/manga/96518
+
+- title: "Welcome to Ethics Class"
+  original: "Koko wa Ima kara Rinri desu."
+  author: "Shiori Amase"
+  tags: [ethics, school, philosophy]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/104780
+
+- title: "What a Wonderful World!"
+  original: "Subarashii Sekai"
+  author: "Inio Asano"
+  tags: [slice of life, drama]
+  status: planned
+  format: Manga
+  link: https://anilist.co/manga/33614
+
+- title: "Zom 100: Bucket List of the Dead"
+  original: "Zom 100: Zombie ni Naru Made ni Shitai 100 no Koto"
+  author: "Haro Aso & Kotaro Takata"
+  tags: [zombies, comedy, adventure]
+  status: planned
+  format: Manga
+  progress: 3
+  link: https://anilist.co/manga/104660
