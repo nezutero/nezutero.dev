@@ -49,7 +49,7 @@ Human beings have this wonderful desire to grow and improve; every single one of
 
 I love stories in all forms, but mostly, I dedicate my time to books, after comes manga. They offer knowledge and lessons about the world, human nature, and life itself. They have been a huge part of my life, of who I am in ways I still carry.
 
-Reading lets you engage seriously with ideas, train your mind to think abstractly, and genuinely change how you see things -- making you a better thinker and engineer. Here is [my curated library of books](https://nezutero.dev/library), which contains the ones I consider worth sharing, that taught me something meaningful or just are amazing/fun reads. You can also check out [my manga & anime library on AniList](https://anilist.co/user/nezutero). Nowadays, I try to stick to reading as my main medium, in my opinion, the best one.
+Reading lets you think about ideas in a new way. It can also help you improve as a person, thinker, and engineer. Here is a [list of all the books, manga, and anime](https://nezutero.dev/library/) I've read and watched over the years. These have shaped my character, taught me life lessons, and influenced me in different ways. In short, understanding why a person is the way they are is also understanding what made them to be the way they are. In today's world, where it's easy to get distracted, and people are always looking for ways to distract themselves, trying to focus on reading as one's main form of entertainment, I believe, helps to find the answers to life's big questions. A book is less likely to make you think about things you weren't supposed to think about.
 
 ---
 
